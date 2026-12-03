@@ -3,17 +3,19 @@ import type { Week9PoolGame } from "./pickem-week9";
 export const week13Number = 13;
 export const week13CapturedAt = "2026-12-01";
 export const week13CapturedLabel = "Dec 1 · user screenshots";
-export const week13ReviewedAt = "2026-12-01T12:18:00-05:00";
-export const week13ReviewedLabel = "Dec 1 · 12:18 PM ET";
+export const week13ReviewedAt = "2026-12-02T19:45:00-05:00";
+export const week13ReviewedLabel = "Dec 2 · 7:45 PM ET";
 export const week13PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week13PoolStatus = "14 exact frozen spreads and the DAL–SEA Monday tiebreaker matchup were verified from user screenshots. Full initial exact-line market audit completed Dec 1 at 12:18 PM ET. Four recommendation changes are active: JAX +3.5 replaces CHI -3.5, CLE +7.5 replaces CIN -7.5, PHI -4.5 replaces ARI +4.5, and GB -7.5 replaces NO +7.5 after Tyler Shough was ruled out and the exact-line market moved to Green Bay. Submission is not yet confirmed.";
-export const week13MarketAsOf = "Full 14-game initial audit Dec 1 at 12:18 PM ET. GB–NO was rechecked Dec 1 at 6:10 PM ET after NFL.com confirmed Tyler Shough will miss multiple weeks and Spencer Rattler is expected to start; the market moved to a GB -7.5 consensus with reviewed exact-line prices around GB -112 / NO -107. Comparable spread quotes were reviewed across DraftKings, FanDuel, BetMGM, Caesars, Bet365, Hard Rock, Pinnacle, Bovada and BookMaker through LunoSport and later market boards. Exact frozen SZN lines remain the scoring lines. Sources: https://www.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury ; https://www.vegasinsider.com/nfl/matchups/packers-vs-saints/ ; https://www.lunosport.com/nfl/odds .";
+export const week13PoolStatus = "14 exact frozen spreads and the DAL–SEA Monday tiebreaker matchup were verified from user screenshots. A full broad-market recheck was completed Dec 2 at 7:45 PM ET, with targeted exact-line checks on the two new changes. Four current sides differ from the original card: JAX +3.5, CLE +7.5, TEN +5.5 and PHI -4.5. NO +7.5 is restored after the prior temporary GB flip. Submission is not yet confirmed.";
+export const week13MarketAsOf = "Full 14-game broad-market recheck Dec 2 at 7:45 PM ET. Washington–Tennessee consensus moved to WAS -4.5, giving frozen TEN +5.5 a full-point advantage; Pinnacle still priced TEN +5.5 at -121. Green Bay–New Orleans consensus settled mostly at GB -6.5/-7, while five independently reviewed exact +7.5 prices charged -148 to -160 for New Orleans. Exact frozen SZN lines remain the scoring lines. Sources: https://plaintextschedule.com/ ; https://agentbets.ai/odds/nfl/washington-commanders-vs-tennessee-titans/ ; https://dane.bet/games/nfl/packers-saints-401873099 ; https://www.vegasinsider.com/nfl/matchups/packers-vs-saints/ .";
 export const week13Standing = { correct: 83, rank: 77, leaderCorrect: 106, note: "User screenshot Dec 1; leader 106. Mike gained 7 correct in Week 12." };
 export const week13RecommendationChanges = [
  { game:"JAX-CHI", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"CHI -3.5", newPick:"JAX +3.5", reason:"Four reviewed exact-line pairs are balanced or price Jacksonville more heavily; robust consensus gives the Jaguars a small exact-line price lean.", submittedCardChanged:false },
  { game:"CIN-CLE", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"CIN -7.5", newPick:"CLE +7.5", reason:"The broad market centers on CIN -7 and exact +7.5 prices favor Cleveland, preserving the key hook above 7.", submittedCardChanged:false },
  { game:"PHI-ARI", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"ARI +4.5", newPick:"PHI -4.5", reason:"Four of five reviewed exact-line pairs are balanced or price Philadelphia more heavily; robust consensus gives the Eagles a small exact-line price lean.", submittedCardChanged:false },
- { game:"GB-NO", changedAt:"2026-12-01T18:10:00-05:00", oldPick:"NO +7.5", newPick:"GB -7.5", reason:"NFL.com confirmed Tyler Shough will miss multiple weeks and Spencer Rattler is expected to start; the market moved to a Green Bay -7.5 consensus and exact-line pricing modestly favors the Packers.", submittedCardChanged:false }
+ { game:"GB-NO", changedAt:"2026-12-01T18:10:00-05:00", oldPick:"NO +7.5", newPick:"GB -7.5", reason:"NFL.com confirmed Tyler Shough will miss multiple weeks and Spencer Rattler is expected to start; the market temporarily moved to a GB -7.5 consensus.", submittedCardChanged:false },
+ { game:"WAS-TEN", changedAt:"2026-12-02T19:45:00-05:00", oldPick:"WAS -5.5", newPick:"TEN +5.5", reason:"The broad market moved to WAS -4.5, giving Tennessee a full extra point at the frozen +5.5; the independently captured exact +5.5 price also favored Tennessee.", submittedCardChanged:false },
+ { game:"GB-NO", changedAt:"2026-12-02T19:45:00-05:00", oldPick:"GB -7.5", newPick:"NO +7.5", reason:"The broad market settled mostly at GB -6.5/-7, while five exact +7.5 prices charged -148 to -160 for New Orleans; the frozen hook above 7 now favors the Saints.", submittedCardChanged:false }
 ] as const;
 export const week13SubmittedCard = {
  confirmedDate: "", confirmationSource: "No Week 13 submission confirmation received",
@@ -96,34 +98,34 @@ export const week13PoolGames: Week9PoolGame[] = [
     "kickoff": "1:00 PM",
     "away": "WAS",
     "home": "TEN",
-    "poolPick": "WAS",
-    "poolLine": -5.5,
+    "poolPick": "TEN",
+    "poolLine": 5.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "WAS",
     "poolSpread": 5.5,
-    "marketLabel": "Dec 1 · 12:18 PM ET audit: DraftKings WAS -5.5 -109/TEN +5.5 -110; FanDuel -115/-105; BetMGM -108/-110; Pinnacle -103/-109. Exact-line pricing is mixed and effectively balanced.",
-    "marketTotal": 48.5,
+    "marketLabel": "Dec 2 · 7:45 PM ET recheck: the broad market is WAS -4.5 across most reviewed books, one point below the frozen pool line. Pinnacle still offered the exact TEN +5.5 at -121.",
+    "marketTotal": 44.5,
     "confidence": 1,
-    "signal": "NO MEASURED EDGE",
-    "rationale": "Retain WAS -5.5 as the transparent provisional tie choice; the reviewed exact-line market does not provide a reliable measured edge.",
-    "watch": "Recheck official injury reports, weather and comparable exact-line prices while The SZN edits remain possible."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip WAS -5.5 → TEN +5.5. The pool gives Tennessee a full extra point versus current consensus, and the independently captured exact +5.5 price also favors the Titans.",
+    "watch": "Recheck final injury reports, Nashville rain/wind and comparable exact-line prices while The SZN edits remain possible."
   },
   {
     "day": "Sun",
     "kickoff": "1:00 PM",
     "away": "GB",
     "home": "NO",
-    "poolPick": "GB",
-    "poolLine": -7.5,
+    "poolPick": "NO",
+    "poolLine": 7.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "GB",
     "poolSpread": 7.5,
-    "marketLabel": "Dec 1 · 6:10 PM ET recheck: NFL.com confirmed Tyler Shough will miss multiple weeks and Spencer Rattler is expected to start. The market moved to a GB -7.5 consensus; reviewed exact-line prices are approximately GB -112 / NO -107.",
+    "marketLabel": "Dec 2 · 7:45 PM ET recheck: the broad market is mostly GB -6.5/-7. Five independently reviewed books priced the exact frozen NO +7.5 from -148 to -160, with GB -7.5 at +118 to +120.",
     "marketTotal": 43.5,
     "confidence": 1,
-    "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Flip NO +7.5 → GB -7.5. The earlier Saints frozen-number advantage disappeared after the confirmed quarterback change moved the market, and current exact-line pricing modestly favors Green Bay.",
-    "watch": "Recheck Wednesday practice reports, especially Green Bay skill-position availability, and comparable exact-line prices while The SZN edits remain possible."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Reverse GB -7.5 → NO +7.5. The pool restores the key hook above 7, and the exact-line prices strongly favor New Orleans despite Tyler Shough's absence.",
+    "watch": "Recheck final injury reports and comparable exact-line prices while The SZN edits remain possible."
   },
   {
     "day": "Sun",
