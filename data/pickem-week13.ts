@@ -3,13 +3,14 @@ import type { Week9PoolGame } from "./pickem-week9";
 export const week13Number = 13;
 export const week13CapturedAt = "2026-12-01";
 export const week13CapturedLabel = "Dec 1 · user screenshots";
-export const week13ReviewedAt = "2026-12-02T19:45:00-05:00";
-export const week13ReviewedLabel = "Dec 2 · 7:45 PM ET";
+export const week13ReviewedAt = "2026-12-05T09:25:00-05:00";
+export const week13ReviewedLabel = "Dec 5 · 9:25 AM ET";
 export const week13PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week13PoolStatus = "14 exact frozen spreads and the DAL–SEA Monday tiebreaker matchup were verified from user screenshots. A full broad-market recheck was completed Dec 2 at 7:45 PM ET, with targeted exact-line checks on the two new changes. Four current sides differ from the original card: JAX +3.5, CLE +7.5, TEN +5.5 and PHI -4.5. NO +7.5 is restored after the prior temporary GB flip. Submission is not yet confirmed.";
-export const week13MarketAsOf = "Full 14-game broad-market recheck Dec 2 at 7:45 PM ET. Washington–Tennessee consensus moved to WAS -4.5, giving frozen TEN +5.5 a full-point advantage; Pinnacle still priced TEN +5.5 at -121. Green Bay–New Orleans consensus settled mostly at GB -6.5/-7, while five independently reviewed exact +7.5 prices charged -148 to -160 for New Orleans. Exact frozen SZN lines remain the scoring lines. Sources: https://plaintextschedule.com/ ; https://agentbets.ai/odds/nfl/washington-commanders-vs-tennessee-titans/ ; https://dane.bet/games/nfl/packers-saints-401873099 ; https://www.vegasinsider.com/nfl/matchups/packers-vs-saints/ .";
+export const week13PoolStatus = "14 exact frozen spreads and the DAL–SEA Monday tiebreaker matchup were verified from user screenshots. A full broad-market recheck was completed Dec 5 at 9:25 AM ET, with a targeted exact-line review of DET–ATL. Five current sides differ from the original card: DET -5.5, JAX +3.5, CLE +7.5, TEN +5.5 and PHI -4.5. NO +7.5 is restored after the prior temporary GB flip. Submission is not yet confirmed.";
+export const week13MarketAsOf = "Full remaining-board broad-market recheck Dec 5 at 9:25 AM ET. Detroit–Atlanta moved to a 13-book DET -6.5 consensus, giving frozen DET -5.5 a full-point advantage; the exact -5.5 board was roughly balanced, so the recommendation changes on the better frozen number rather than an inflated probability claim. Other current FFCC sides remain supported by the reviewed consensus board. Exact frozen SZN lines remain the scoring lines. Sources: https://askkelly.ai/nfl/odds?f=week+%3D+13 ; https://dfstud.com/nfl/lines/?day=2026-12-06 ; https://www.optimal-bet.com/nfl/games/12754d18-e948-4a41-849a-4f94b3685cf6/lions-at-falcons-2026-12-06 .";
 export const week13Standing = { correct: 83, rank: 77, leaderCorrect: 106, note: "User screenshot Dec 1; leader 106. Mike gained 7 correct in Week 12." };
 export const week13RecommendationChanges = [
+ { game:"DET-ATL", changedAt:"2026-12-05T09:25:00-05:00", oldPick:"ATL +5.5", newPick:"DET -5.5", reason:"The broad market moved to a 13-book DET -6.5 consensus, giving Detroit a full extra point at the frozen -5.5; the exact -5.5 board is roughly balanced, so the edge is the better number.", submittedCardChanged:false },
  { game:"JAX-CHI", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"CHI -3.5", newPick:"JAX +3.5", reason:"Four reviewed exact-line pairs are balanced or price Jacksonville more heavily; robust consensus gives the Jaguars a small exact-line price lean.", submittedCardChanged:false },
  { game:"CIN-CLE", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"CIN -7.5", newPick:"CLE +7.5", reason:"The broad market centers on CIN -7 and exact +7.5 prices favor Cleveland, preserving the key hook above 7.", submittedCardChanged:false },
  { game:"PHI-ARI", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"ARI +4.5", newPick:"PHI -4.5", reason:"Four of five reviewed exact-line pairs are balanced or price Philadelphia more heavily; robust consensus gives the Eagles a small exact-line price lean.", submittedCardChanged:false },
@@ -47,16 +48,16 @@ export const week13PoolGames: Week9PoolGame[] = [
     "kickoff": "1:00 PM",
     "away": "DET",
     "home": "ATL",
-    "poolPick": "ATL",
-    "poolLine": 5.5,
+    "poolPick": "DET",
+    "poolLine": -5.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "DET",
     "poolSpread": 5.5,
-    "marketLabel": "Dec 1 · 12:18 PM ET audit: DraftKings DET -5.5 -107/ATL +5.5 -112; FanDuel -105/-115; Pinnacle -108/-104. The broader exact-line set is close with a modest Atlanta shade at major books.",
+    "marketLabel": "Dec 5 · 9:25 AM ET audit: 13-book consensus moved to DET -6.5, including Pinnacle -6.5 -109 and major books from -112 to -115. The frozen DET -5.5 is one point better; the separately reviewed exact -5.5 board is roughly balanced.",
     "marketTotal": 52.5,
     "confidence": 1,
-    "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Retain ATL +5.5. The exact frozen line is close to balanced, but the reviewed major-book prices modestly favor Atlanta.",
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip ATL +5.5 → DET -5.5. The broad market now asks Detroit to lay 6.5, so the frozen pool number gives the Lions a full extra point; the exact -5.5 board is roughly balanced, so no calibrated cover probability is claimed.",
     "watch": "Recheck official injury reports, weather and comparable exact-line prices while The SZN edits remain possible."
   },
   {
