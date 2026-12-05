@@ -1,4 +1,4 @@
-export type ActionableAlert = { id: string; category: "Fantasy" | "Survivor" | "Pick'em"; headline: string; detail: string; href: string; active: boolean; pushRevision?: string; };
+export type ActionableAlert = { id: string; category: "Fantasy" | "Survivor" | "Pick'em"; headline: string; detail: string; href: string; active: boolean; pushRevision?: string; push?: boolean; };
 
 // Breaking-news + push source of truth. Active means NEW, VERIFIED, TIME-SENSITIVE,
 // and requiring a change in Mike's actual lineup, waiver/trade action, live Survivor
