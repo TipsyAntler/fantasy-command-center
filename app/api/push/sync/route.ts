@@ -11,7 +11,7 @@ function categoryForPush(category: string): FfccPushAlert["category"] {
 }
 
 export async function GET() {
-  const active = actionableAlerts.filter(isActionableBreakingAlert);
+  const active = actionableAlerts.filter((alert) => isActionableBreakingAlert(alert) && alert.push !== false);
   const results: Array<{ id: string; sent: boolean; error?: string }> = [];
 
   for (const alert of active) {
