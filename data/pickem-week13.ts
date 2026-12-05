@@ -3,13 +3,18 @@ import type { Week9PoolGame } from "./pickem-week9";
 export const week13Number = 13;
 export const week13CapturedAt = "2026-12-01";
 export const week13CapturedLabel = "Dec 1 · user screenshots";
-export const week13ReviewedAt = "2026-12-05T09:25:00-05:00";
-export const week13ReviewedLabel = "Dec 5 · 9:25 AM ET";
+export const week13ReviewedAt = "2026-12-05T18:17:00-05:00";
+export const week13ReviewedLabel = "Dec 5 · 6:17 PM ET";
 export const week13PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week13PoolStatus = "14 exact frozen spreads and the DAL–SEA Monday tiebreaker matchup were verified from user screenshots. A full broad-market recheck was completed Dec 5 at 9:25 AM ET, with a targeted exact-line review of DET–ATL. Five current sides differ from the original card: DET -5.5, JAX +3.5, CLE +7.5, TEN +5.5 and PHI -4.5. NO +7.5 is restored after the prior temporary GB flip. Submission is not yet confirmed.";
-export const week13MarketAsOf = "Full remaining-board broad-market recheck Dec 5 at 9:25 AM ET. Detroit–Atlanta moved to a 13-book DET -6.5 consensus, giving frozen DET -5.5 a full-point advantage; the exact -5.5 board was roughly balanced, so the recommendation changes on the better frozen number rather than an inflated probability claim. Other current FFCC sides remain supported by the reviewed consensus board. Exact frozen SZN lines remain the scoring lines. Sources: https://askkelly.ai/nfl/odds?f=week+%3D+13 ; https://dfstud.com/nfl/lines/?day=2026-12-06 ; https://www.optimal-bet.com/nfl/games/12754d18-e948-4a41-849a-4f94b3685cf6/lions-at-falcons-2026-12-06 .";
+export const week13PoolStatus = "14 exact frozen spreads and the DAL–SEA Monday tiebreaker matchup were verified from user screenshots. A full 13-book market and final-injury recheck was completed Dec 5 at 6:17 PM ET. Eight current sides differ from the original card: DET -5.5, JAX +3.5, CLE +7.5, TEN +5.5, SF -6.5, MIN -6.5, NE +9.5 and PIT +2.5. ARI +4.5 and NO +7.5 are restored after temporary opposite-side flips. Submission is not yet confirmed.";
+export const week13MarketAsOf = "Full remaining-board recheck Dec 5 at 6:17 PM ET using Ask Kelly’s timestamped consensus, DFStud’s live 13-book board, exact frozen-line pairs where available, and official final injury reports. Five sides changed: SF -6.5 now avoids a live -7; ARI +4.5 is a half to full point above the PHI -3.5/-4 market and both exact +4.5 pairs favor Arizona; NE +9.5 is a point above the BUF -8.5 consensus and both exact +9.5 pairs lean New England; MIN -6.5 avoids a live -7 and all four exact -6.5 pairs favor Minnesota; PIT +2.5 is a half to full point above the HOU -1.5/-2 market and four exact pairs are balanced or favor Pittsburgh. Exact frozen SZN lines remain the scoring lines. Sources: https://askkelly.ai/nfl/odds?f=week+%3D+13 ; https://dfstud.com/nfl/lines/?day=2026-12-06 ; official team injury reports.";
 export const week13Standing = { correct: 83, rank: 77, leaderCorrect: 106, note: "User screenshot Dec 1; leader 106. Mike gained 7 correct in Week 12." };
 export const week13RecommendationChanges = [
+ { game:"SF-NYG", changedAt:"2026-12-05T18:17:00-05:00", oldPick:"NYG +6.5", newPick:"SF -6.5", reason:"Fresh 13-book consensus moved to SF -7 after Brock Purdy was reported traveling and expected to start, so the frozen -6.5 avoids the key 7.", submittedCardChanged:false },
+ { game:"PHI-ARI", changedAt:"2026-12-05T18:17:00-05:00", oldPick:"PHI -4.5", newPick:"ARI +4.5", reason:"The broad market moved to PHI -3.5/-4, while both current exact +4.5 pairs priced Arizona more heavily.", submittedCardChanged:false },
+ { game:"BUF-NE", changedAt:"2026-12-05T18:17:00-05:00", oldPick:"BUF -9.5", newPick:"NE +9.5", reason:"The broad market moved to BUF -8.5, giving New England a full extra point at the frozen +9.5; both current exact +9.5 pairs also lean New England.", submittedCardChanged:false },
+ { game:"CAR-MIN", changedAt:"2026-12-05T18:17:00-05:00", oldPick:"CAR +6.5", newPick:"MIN -6.5", reason:"The broad market moved to MIN -7, and all four current exact -6.5 pairs price Minnesota more heavily.", submittedCardChanged:false },
+ { game:"HOU-PIT", changedAt:"2026-12-05T18:17:00-05:00", oldPick:"HOU -2.5", newPick:"PIT +2.5", reason:"The broad market moved to HOU -1.5/-2, giving Pittsburgh a half to full extra point at +2.5; four exact pairs are balanced or price Pittsburgh more heavily.", submittedCardChanged:false },
  { game:"DET-ATL", changedAt:"2026-12-05T09:25:00-05:00", oldPick:"ATL +5.5", newPick:"DET -5.5", reason:"The broad market moved to a 13-book DET -6.5 consensus, giving Detroit a full extra point at the frozen -5.5; the exact -5.5 board is roughly balanced, so the edge is the better number.", submittedCardChanged:false },
  { game:"JAX-CHI", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"CHI -3.5", newPick:"JAX +3.5", reason:"Four reviewed exact-line pairs are balanced or price Jacksonville more heavily; robust consensus gives the Jaguars a small exact-line price lean.", submittedCardChanged:false },
  { game:"CIN-CLE", changedAt:"2026-12-01T12:18:00-05:00", oldPick:"CIN -7.5", newPick:"CLE +7.5", reason:"The broad market centers on CIN -7 and exact +7.5 prices favor Cleveland, preserving the key hook above 7.", submittedCardChanged:false },
@@ -24,7 +29,7 @@ export const week13SubmittedCard = {
  note: "Initial FFCC recommendations are not treated as submitted until Mike explicitly confirms."
 };
 export const week13PendingPoolGames: {day:string;kickoff:string;away:string;home:string;mikeVibe:string;reason:string}[] = [];
-export const week13Tiebreaker = { matchup:"DAL @ SEA", earlyFfccTarget:"52", currentMarketTotal:"51.5–52 (Dec 1 audit)", note:"A reviewed market cluster of 51.5–52 supports the provisional 52 total. Submission and the pool's exact tiebreaker edit deadline are not yet confirmed." };
+export const week13Tiebreaker = { matchup:"DAL @ SEA", earlyFfccTarget:"52", currentMarketTotal:"51.5 (Dec 5 audit)", note:"The refreshed market total remains 51.5, supporting the provisional 52 total. Submission and the pool's exact tiebreaker edit deadline are not yet confirmed." };
 export const week13PoolGames: Week9PoolGame[] = [
   {
     "day": "Thu",
@@ -133,17 +138,17 @@ export const week13PoolGames: Week9PoolGame[] = [
     "kickoff": "1:00 PM",
     "away": "SF",
     "home": "NYG",
-    "poolPick": "NYG",
-    "poolLine": 6.5,
+    "poolPick": "SF",
+    "poolLine": -6.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "SF",
     "poolSpread": 6.5,
-    "marketLabel": "Dec 5 · 4:17 PM ET targeted update: Brock Purdy is traveling to New Jersey and is expected to start. The fresh 13-book consensus is SF -6.5, with some boards at -7; frozen NYG +6.5 is now aligned with consensus rather than holding the earlier broad-market advantage. Sources: NBC Sports/PFT and DFStud.",
+    "marketLabel": "Dec 5 · 6:17 PM ET audit: Ask Kelly and the live 13-book board show SF -7 after Brock Purdy was reported traveling and expected to start. The frozen SF -6.5 avoids the key 7; exact -6.5 prices varied by venue, so no calibrated edge size is claimed.",
     "marketTotal": 46.5,
     "confidence": 1,
-    "signal": "NO MEASURED EDGE / PROVISIONAL TIE CHOICE",
-    "rationale": "Retain NYG +6.5. Purdy's availability is now resolved and the frozen spread is aligned with the broad market; without a validated opposite exact-line signal, keep the prior side transparently.",
-    "watch": "Recheck Sunday inactives and comparable exact-line prices before the 1:00 PM ET edit lock; this targeted update does not advance the full-board audit timestamp."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip NYG +6.5 → SF -6.5. The current consensus asks San Francisco to lay 7, while the pool lets FFCC stop at 6.5; Purdy’s expected return resolves the earlier availability concern.",
+    "watch": "Recheck Sunday inactives and comparable exact-line prices before the 1:00 PM ET edit lock."
   },
   {
     "day": "Sun",
@@ -184,68 +189,68 @@ export const week13PoolGames: Week9PoolGame[] = [
     "kickoff": "4:05 PM",
     "away": "PHI",
     "home": "ARI",
-    "poolPick": "PHI",
-    "poolLine": -4.5,
+    "poolPick": "ARI",
+    "poolLine": 4.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "PHI",
     "poolSpread": 4.5,
-    "marketLabel": "Dec 1 · 12:18 PM ET audit: DraftKings PHI -4.5 -114/ARI +4.5 -106; FanDuel -110/-110; BetMGM -110/-108; Caesars -112/-108; Pinnacle -106/-106. The robust exact-line consensus modestly favors Philadelphia.",
+    "marketLabel": "Dec 5 · 6:17 PM ET audit: the 13-book market is PHI -3.5/-4. The two current exact frozen pairs price ARI +4.5 at -115 against PHI -4.5 at -105/-111.",
     "marketTotal": 38,
     "confidence": 1,
-    "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Flip ARI +4.5 → PHI -4.5. Four of five reviewed exact-line pairs are balanced or price Philadelphia more heavily; the lean is small, not calibrated.",
-    "watch": "Recheck official injury reports, weather and comparable exact-line prices while The SZN edits remain possible."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Reverse PHI -4.5 → ARI +4.5. The pool gives Arizona a half to full point beyond current consensus, and both exact +4.5 pairs favor the Cardinals; the market already incorporates Carson Beck’s absence.",
+    "watch": "Recheck final inactives and exact-line prices before the 4:05 PM ET kickoff if The SZN remains editable."
   },
   {
     "day": "Sun",
     "kickoff": "4:25 PM",
     "away": "CAR",
     "home": "MIN",
-    "poolPick": "CAR",
-    "poolLine": 6.5,
+    "poolPick": "MIN",
+    "poolLine": -6.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "MIN",
     "poolSpread": 6.5,
-    "marketLabel": "Dec 1 · 12:18 PM ET audit: FanDuel CAR +6.5 -114/MIN -6.5 -106; Bet365 -113/-107; Pinnacle -110/-102; DraftKings and BetMGM -110/-110. Exact-line consensus favors Carolina.",
-    "marketTotal": 43.5,
+    "marketLabel": "Dec 5 · 6:17 PM ET audit: 13-book consensus moved to MIN -7. Four current exact -6.5 pairs price Minnesota more heavily, from -113 to -127, with Carolina +6.5 from +111 to -105.",
+    "marketTotal": 44.5,
     "confidence": 1,
-    "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Retain CAR +6.5. The exact frozen line is priced toward Carolina across the robust reviewed set.",
-    "watch": "Recheck official injury reports, weather and comparable exact-line prices while The SZN edits remain possible."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip CAR +6.5 → MIN -6.5. The frozen favorite avoids the key 7, and every reviewed exact -6.5 pair favors Minnesota after proportional de-vig.",
+    "watch": "Recheck Jordan Addison, Christian Darrisaw and final inactives before the 4:25 PM ET kickoff if edits remain open."
   },
   {
     "day": "Sun",
     "kickoff": "4:25 PM",
     "away": "BUF",
     "home": "NE",
-    "poolPick": "BUF",
-    "poolLine": -9.5,
+    "poolPick": "NE",
+    "poolLine": 9.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "BUF",
     "poolSpread": 9.5,
-    "marketLabel": "Dec 1 · 12:18 PM ET audit: DraftKings BUF -9.5 -113/NE +9.5 -106; FanDuel -120/+100; Caesars -115/-104; Pinnacle -108/-106. Exact-line consensus favors Buffalo.",
-    "marketTotal": 43,
+    "marketLabel": "Dec 5 · 6:17 PM ET audit: 13-book consensus moved to BUF -8.5. The two current exact frozen pairs lean NE +9.5 after proportional de-vig; the official report lists Drake Maye out, a status already reflected in the live market.",
+    "marketTotal": 44,
     "confidence": 1,
-    "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Retain BUF -9.5. Multiple exact-line pairs price Buffalo more heavily; the signal is modest and uncalibrated.",
-    "watch": "Recheck official injury reports, weather and comparable exact-line prices while The SZN edits remain possible."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip BUF -9.5 → NE +9.5. The pool gives New England a full extra point versus current consensus, and the available exact +9.5 pairs also lean toward the Patriots despite Maye’s absence.",
+    "watch": "Recheck Sunday inactives and exact-line prices before the 4:25 PM ET kickoff if The SZN remains editable."
   },
   {
     "day": "Sun",
     "kickoff": "8:20 PM",
     "away": "HOU",
     "home": "PIT",
-    "poolPick": "HOU",
-    "poolLine": -2.5,
+    "poolPick": "PIT",
+    "poolLine": 2.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "HOU",
     "poolSpread": 2.5,
-    "marketLabel": "Dec 1 · 12:18 PM ET audit: several books have moved HOU to -3; exact -2.5 quotes include DraftKings -123, BetMGM -118, Bet365 -119 and BookMaker -122.",
-    "marketTotal": 40.5,
+    "marketLabel": "Dec 5 · 6:17 PM ET audit: the broad market moved to HOU -1.5/-2. Four exact frozen pairs are balanced or price PIT +2.5 more heavily, while Houston is missing Kayshon Boutte and Danielle Hunter among its official outs.",
+    "marketTotal": 36.5,
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "Retain HOU -2.5. The pool stays below the key 3 while several books have moved to Houston -3; exact -2.5 pricing strongly supports Houston.",
-    "watch": "Recheck official injury reports, weather and comparable exact-line prices while The SZN edits remain possible."
+    "rationale": "Flip HOU -2.5 → PIT +2.5. The pool gives Pittsburgh a half to full point beyond consensus, and no reviewed exact pair favors Houston enough to overcome that worse number.",
+    "watch": "Recheck final inactives and exact-line prices before the 8:20 PM ET kickoff if The SZN remains editable."
   },
   {
     "day": "Mon",
