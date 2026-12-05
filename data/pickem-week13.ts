@@ -138,12 +138,12 @@ export const week13PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "SF",
     "poolSpread": 6.5,
-    "marketLabel": "Dec 1 · 12:18 PM ET audit: DraftKings, BetMGM, Caesars and Pinnacle show SF -6 while FanDuel/Bet365/Hard Rock show -5.5. Frozen NYG +6.5 is a half to full point better.",
-    "marketTotal": 46,
+    "marketLabel": "Dec 5 · 4:17 PM ET targeted update: Brock Purdy is traveling to New Jersey and is expected to start. The fresh 13-book consensus is SF -6.5, with some boards at -7; frozen NYG +6.5 is now aligned with consensus rather than holding the earlier broad-market advantage. Sources: NBC Sports/PFT and DFStud.",
+    "marketTotal": 46.5,
     "confidence": 1,
-    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "Retain NYG +6.5. The pool side is better than every reviewed standard-market spread.",
-    "watch": "Recheck official injury reports, weather and comparable exact-line prices while The SZN edits remain possible."
+    "signal": "NO MEASURED EDGE / PROVISIONAL TIE CHOICE",
+    "rationale": "Retain NYG +6.5. Purdy's availability is now resolved and the frozen spread is aligned with the broad market; without a validated opposite exact-line signal, keep the prior side transparently.",
+    "watch": "Recheck Sunday inactives and comparable exact-line prices before the 1:00 PM ET edit lock; this targeted update does not advance the full-board audit timestamp."
   },
   {
     "day": "Sun",
