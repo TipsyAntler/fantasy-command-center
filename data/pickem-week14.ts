@@ -8,9 +8,9 @@ export const week14PoolName = "The SZN · NFL Super Pick'em · NFL-575";
 export const week14PoolStatus = "All 15 exact frozen lines verified. Early market-only provisional card; full injury, weather, independent exact-line and lock audit pending";
 export const week14MarketAsOf = "Early market screen retrieved Dec 8 from FanDuel displayed odds and FantasyData, compared with Dec 7 DraftKings (CBS Sports) and BetMGM (Yahoo Sports) article snapshots. Individual quote times and feed independence are unverified; no full audit timestamp or calibrated cover probabilities are claimed. Sources: https://fanduel.com/research/nfl-odds-week-14-schedule-betting-odds-for-every-game ; https://fantasydata.com/nfl/odds ; https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/ ; https://sports.yahoo.com/nfl/betting/article/nfl-week-14-odds-betting-full-list-of-week-14-spreads-162152308.html";
 export const week14Standing = {correct:88,rank:82,leaderCorrect:114,note:"Dec 8 user screenshot; Week 13 vibes 5/14."};
-export const week14SubmittedCard = {confirmedDate:"",confirmationSource:"Screenshot shows 0 of 15 picks made",picks:{} as Record<string,string>,tiebreaker:"",note:"No submission confirmed."};
+export const week14SubmittedCard = {confirmedDate:"2026-12-08",confirmationSource:"Mike confirmed submitted in chat; interpreted as the displayed FFCC card and 41-point tiebreaker",picks:{"MIN-NE":"NE +5.5","KC-CIN":"CIN +3.5","ATL-CLE":"ATL +4.5","TEN-DET":"TEN +8.5","CHI-MIA":"CHI -16.5","DEN-NYJ":"NYJ +3.5","IND-PHI":"IND +3.5","HOU-WAS":"HOU -2.5","NO-CAR":"NO +5.5","TB-BAL":"TB +2.5","LAC-LV":"LAC +3.5","LAR-SF":"SF -5.5","NYG-SEA":"NYG +7.5","BUF-GB":"BUF -2.5","PIT-JAX":"JAX -6.5"} as Record<string,string>,tiebreaker:"41",note:"Immutable submitted baseline; later FFCC recommendations must remain separate. User confirmation, not direct SZN verification."};
 export const week14PendingPoolGames: {day:string;kickoff:string;away:string;home:string;mikeVibe:string;reason:string}[] = [];
-export const week14Tiebreaker = {matchup:"PIT @ JAX",earlyFfccTarget:"41",currentMarketTotal:"40.5–41.5",note:"Provisional 41 from displayed FanDuel 40.5, FantasyData 41, Dec 7 BetMGM 40.5 and DraftKings 41.5. Exact submission and edit lock not verified."};
+export const week14Tiebreaker = {matchup:"PIT @ JAX",earlyFfccTarget:"41",currentMarketTotal:"40.5–41.5",note:"Provisional 41 from displayed FanDuel 40.5, FantasyData 41, Dec 7 BetMGM 40.5 and DraftKings 41.5. Submission confirmed by Mike in chat; exact edit lock not verified."};
 export const week14PoolGames: Week9PoolGame[] = [
   {
     "day": "Thu",
@@ -27,7 +27,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
     "rationale": "Both displayed exact-line pairs shade New England; modest lean.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -44,7 +44,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
     "rationale": "Cincinnati gets the hook above 3 against a market below 3.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -61,7 +61,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
     "rationale": "Earlier numbers favored Atlanta's extra half point; exact prices conflict with that lean. Provisional tie choice.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -78,7 +78,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
     "rationale": "Earlier Detroit advantage has largely disappeared; slight Tennessee shade in one feed is not a robust edge.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -95,7 +95,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
     "rationale": "Frozen Chicago -16.5 is better than displayed standard numbers; no exact-line pair verified.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -112,7 +112,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
     "rationale": "Jets receive the key half point above 3.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -129,7 +129,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
     "rationale": "Colts receive the key half point above 3.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -146,7 +146,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
     "rationale": "Both displayed exact pairs shade Houston; earlier markets also favored Houston's frozen number.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -163,7 +163,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
     "rationale": "Latest exact quotes are essentially balanced. New Orleans is a provisional tie choice, not a demonstrated edge.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -180,7 +180,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
     "rationale": "Both exact pairs lean Tampa Bay modestly.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -197,7 +197,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
     "rationale": "Both displayed exact pairs favor Chargers after de-vig, though feed independence is not confirmed.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -214,7 +214,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
     "rationale": "More recent displayed numbers favor frozen SF -5.5; earlier odds differed, so recheck.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -231,7 +231,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
     "rationale": "Giants receive the hook above 7 versus all reviewed numbers.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Sun",
@@ -248,7 +248,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
     "rationale": "Exact prices disagree. Buffalo is a provisional tie choice, no measured advantage.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   },
   {
     "day": "Mon",
@@ -265,7 +265,7 @@ export const week14PoolGames: Week9PoolGame[] = [
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
     "rationale": "Essentially balanced exact-line market; Jacksonville is a provisional tie choice.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks before submission."
+    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
   }
 ];
 export const week14InitialCard = {
