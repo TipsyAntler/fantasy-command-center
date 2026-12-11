@@ -5,8 +5,8 @@ export const week14CapturedLabel = "Dec 8 · 9:24 AM ET · user screenshots";
 export const week14ReviewedAt = "";
 export const week14ReviewedLabel = "";
 export const week14PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week14PoolStatus = "All 15 exact frozen lines verified. Early market-only provisional card; full injury, weather, independent exact-line and lock audit pending";
-export const week14MarketAsOf = "Early market screen retrieved Dec 8 from FanDuel displayed odds and FantasyData, compared with Dec 7 DraftKings (CBS Sports) and BetMGM (Yahoo Sports) article snapshots. PIT–JAX tiebreaker rechecked Dec 10 at 2:17 PM ET: DraftKings and Hard Rock 38.5, FanDuel 39.5 via LineSmart, prompting FFCC 41→39. Individual quote times and feed independence are otherwise unverified; no full-board audit timestamp or calibrated cover probabilities are claimed. Sources: https://fanduel.com/research/nfl-odds-week-14-schedule-betting-odds-for-every-game ; https://fantasydata.com/nfl/odds ; https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/ ; https://sports.yahoo.com/nfl/betting/article/nfl-week-14-odds-betting-full-list-of-week-14-spreads-162152308.html ; https://linesmart.app/nfl/games/pittsburgh-steelers-at-jacksonville-jaguars-2026-12-14/";
+export const week14PoolStatus = "All 15 exact frozen lines verified. Friday market refresh produced three FFCC recommendation flips; immutable submitted card remains separate. Full exact-line quote coverage and pool edit-lock verification remain incomplete";
+export const week14MarketAsOf = "Early market screen retrieved Dec 8 from FanDuel displayed odds and FantasyData, compared with Dec 7 DraftKings (CBS Sports) and BetMGM (Yahoo Sports) article snapshots. PIT–JAX tiebreaker rechecked Dec 10 at 2:17 PM ET: DraftKings and Hard Rock 38.5, FanDuel 39.5 via LineSmart, prompting FFCC 41→39. Friday Dec 11 market refresh found DET -9.5, CHI -15.5 and SEA -8 to -8.5 versus the fixed pool lines, prompting FFCC flips to DET -8.5, MIA +16.5 and SEA -7.5. Individual quote times and feed independence are otherwise unverified; no full-board audit timestamp or calibrated cover probabilities are claimed. Sources: https://fanduel.com/research/nfl-odds-week-14-schedule-betting-odds-for-every-game ; https://fantasydata.com/nfl/odds ; https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/ ; https://sports.yahoo.com/nfl/betting/article/nfl-week-14-odds-betting-full-list-of-week-14-spreads-162152308.html ; https://linesmart.app/nfl/games/pittsburgh-steelers-at-jacksonville-jaguars-2026-12-14/";
 export const week14Standing = {correct:88,rank:82,leaderCorrect:114,note:"Dec 8 user screenshot; Week 13 vibes 5/14."};
 export const week14SubmittedCard = {confirmedDate:"2026-12-08",confirmationSource:"Mike confirmed submitted in chat; interpreted as the displayed FFCC card and 41-point tiebreaker",picks:{"MIN-NE":"NE +5.5","KC-CIN":"CIN +3.5","ATL-CLE":"ATL +4.5","TEN-DET":"TEN +8.5","CHI-MIA":"CHI -16.5","DEN-NYJ":"NYJ +3.5","IND-PHI":"IND +3.5","HOU-WAS":"HOU -2.5","NO-CAR":"NO +5.5","TB-BAL":"TB +2.5","LAC-LV":"LAC +3.5","LAR-SF":"SF -5.5","NYG-SEA":"NYG +7.5","BUF-GB":"BUF -2.5","PIT-JAX":"JAX -6.5"} as Record<string,string>,tiebreaker:"41",note:"Immutable submitted baseline; later FFCC recommendations must remain separate. User confirmation, not direct SZN verification."};
 export const week14PendingPoolGames: {day:string;kickoff:string;away:string;home:string;mikeVibe:string;reason:string}[] = [];
@@ -68,34 +68,34 @@ export const week14PoolGames: Week9PoolGame[] = [
     "kickoff": "1:00 PM",
     "away": "TEN",
     "home": "DET",
-    "poolPick": "TEN",
-    "poolLine": 8.5,
+    "poolPick": "DET",
+    "poolLine": -8.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "DET",
     "poolSpread": 8.5,
-    "marketLabel": "Dec 8 retrieval (displayed feed, individual quote times unverified): FD exact -110/-110; FantasyData TEN -113 / DET -109. Dec 7 MGM and DK DET -10.",
+    "marketLabel": "Dec 11 Friday refresh: consensus DET -9.5, total 53.5. Frozen DET -8.5 is one point better; quote-level exact -8.5 pairs were not fully captured.",
     "marketTotal": 54.5,
     "confidence": 1,
-    "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Earlier Detroit advantage has largely disappeared; slight Tennessee shade in one feed is not a robust edge.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip to Detroit -8.5. Detroit’s efficient offense and Tennessee’s defensive ceiling risk support the favorite, while the fixed line is a point better than market. Gibbs/Sewell availability and backdoor exposure are the strongest countercase and limit confidence.",
+    "watch": "Recheck final Detroit offensive availability, exact-line prices and The SZN edit status before kickoff."
   },
   {
     "day": "Sun",
     "kickoff": "1:00 PM",
     "away": "CHI",
     "home": "MIA",
-    "poolPick": "CHI",
-    "poolLine": -16.5,
+    "poolPick": "MIA",
+    "poolLine": 16.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "CHI",
     "poolSpread": 16.5,
-    "marketLabel": "Dec 8 retrieval (displayed feed, individual quote times unverified): FD CHI -17.5 (+100), MIA +17.5 (-120); FantasyData CHI -17; Dec 7 MGM -17, DK -16.5.",
+    "marketLabel": "Dec 11 Friday refresh: consensus CHI -15.5, total 40.5. Frozen MIA +16.5 gains a full point; outdoor forecast included meaningful wind.",
     "marketTotal": 43,
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "Frozen Chicago -16.5 is better than displayed standard numbers; no exact-line pair verified.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
+    "rationale": "Flip to Miami +16.5. The extra point, low total and wind raise underdog/backdoor value at an extreme spread. Miami’s poor record, backup-QB offense and absences are the strongest case for Chicago and keep this number-driven rather than high confidence.",
+    "watch": "Recheck kickoff wind, inactives, exact-line prices and The SZN edit status."
   },
   {
     "day": "Sun",
@@ -221,17 +221,17 @@ export const week14PoolGames: Week9PoolGame[] = [
     "kickoff": "4:25 PM",
     "away": "NYG",
     "home": "SEA",
-    "poolPick": "NYG",
-    "poolLine": 7.5,
+    "poolPick": "SEA",
+    "poolLine": -7.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "SEA",
     "poolSpread": 7.5,
-    "marketLabel": "Dec 8 retrieval (displayed feed, individual quote times unverified): FD SEA -7; FantasyData -6.5; Dec 7 MGM/DK -7.",
+    "marketLabel": "Dec 11 Friday refresh: consensus SEA -8 with books ranging -7.5 to -8.5, total 39.5. Frozen SEA -7.5 is up to a point better than market.",
     "marketTotal": 40.5,
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "Giants receive the hook above 7 versus all reviewed numbers.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
+    "rationale": "Flip to Seattle -7.5. The market moved through the frozen number, Seattle is healthier, and New York has offensive-line and skill-position uncertainty. A low total and late backdoor touchdown are the strongest countercase.",
+    "watch": "Recheck Giants offensive availability, exact-line prices and The SZN edit status before kickoff."
   },
   {
     "day": "Sun",
@@ -285,4 +285,8 @@ export const week14InitialCard = {
   "BUF-GB": "BUF -2.5",
   "PIT-JAX": "JAX -6.5"
 } as const;
-export const week14RecommendationChanges = [] as const;
+export const week14RecommendationChanges = [
+  {game:"TEN-DET",oldPick:"TEN +8.5",newPick:"DET -8.5",changedAt:"2026-12-11T10:17:00-05:00",evidence:"Friday consensus DET -9.5 makes frozen DET -8.5 one point favorable; Detroit offensive strength outweighs the Gibbs/Sewell and backdoor countercase, with uncalibrated edge size."},
+  {game:"CHI-MIA",oldPick:"CHI -16.5",newPick:"MIA +16.5",changedAt:"2026-12-11T10:17:00-05:00",evidence:"Friday consensus CHI -15.5 makes frozen MIA +16.5 one point favorable; low total and wind improve backdoor value, though Miami’s offense is the major countercase."},
+  {game:"NYG-SEA",oldPick:"NYG +7.5",newPick:"SEA -7.5",changedAt:"2026-12-11T10:17:00-05:00",evidence:"Friday consensus SEA -8 to -8.5 moved through the frozen number; Seattle’s health and New York’s offensive availability concerns support the favorite, with low-total backdoor risk."}
+] as const;
