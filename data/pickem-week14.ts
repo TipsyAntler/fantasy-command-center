@@ -5,8 +5,8 @@ export const week14CapturedLabel = "Dec 8 · 9:24 AM ET · user screenshots";
 export const week14ReviewedAt = "";
 export const week14ReviewedLabel = "";
 export const week14PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week14PoolStatus = "All 15 exact frozen lines verified. Friday market refresh produced three FFCC recommendation flips; immutable submitted card remains separate. Final-game tiebreaker target moved 39→38 after the Sunday-night total fell to 37.5. Full exact-line quote coverage and pool edit-lock verification remain incomplete";
-export const week14MarketAsOf = "Early market screen retrieved Dec 8 from FanDuel displayed odds and FantasyData, compared with Dec 7 DraftKings (CBS Sports) and BetMGM (Yahoo Sports) article snapshots. PIT–JAX tiebreaker rechecked Dec 10 at 2:17 PM ET: DraftKings and Hard Rock 38.5, FanDuel 39.5 via LineSmart, prompting FFCC 41→39. Rechecked Dec 13 at 10:16 PM ET: six reviewed books held JAX -6.5 with balanced pricing, while the consensus total fell to 37.5, prompting FFCC 39→38. Friday Dec 11 market refresh found DET -9.5, CHI -15.5 and SEA -8 to -8.5 versus the fixed pool lines, prompting FFCC flips to DET -8.5, MIA +16.5 and SEA -7.5. Individual quote times and feed independence are otherwise unverified; no full-board audit timestamp or calibrated cover probabilities are claimed. Sources: https://fanduel.com/research/nfl-odds-week-14-schedule-betting-odds-for-every-game ; https://fantasydata.com/nfl/odds ; https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/ ; https://sports.yahoo.com/nfl/betting/article/nfl-week-14-odds-betting-full-list-of-week-14-spreads-162152308.html ; https://linesmart.app/nfl/games/pittsburgh-steelers-at-jacksonville-jaguars-2026-12-14/";
+export const week14PoolStatus = "All 15 exact frozen lines verified. Friday market refresh produced three FFCC recommendation flips; Monday final-game refresh added PIT +6.5 over JAX -6.5 after the broad market moved to JAX -6. Immutable submitted card remains separate. Final-game tiebreaker target is 38. Pool edit-lock verification remains incomplete";
+export const week14MarketAsOf = "Early market screen retrieved Dec 8 from FanDuel displayed odds and FantasyData, compared with Dec 7 DraftKings (CBS Sports) and BetMGM (Yahoo Sports) article snapshots. PIT–JAX tiebreaker rechecked Dec 10 at 2:17 PM ET: DraftKings and Hard Rock 38.5, FanDuel 39.5 via LineSmart, prompting FFCC 41→39. Rechecked Dec 13 at 10:16 PM ET: six reviewed books held JAX -6.5 with balanced pricing, while the consensus total fell to 37.5, prompting FFCC 39→38. Friday Dec 11 market refresh found DET -9.5, CHI -15.5 and SEA -8 to -8.5 versus the fixed pool lines, prompting FFCC flips to DET -8.5, MIA +16.5 and SEA -7.5. Monday Dec 14 final-game recheck at 12:40 PM ET: 10 of 12 reviewed books dealt JAX -6, while the two exact -6.5 books priced PIT +6.5 at -115 and -120; FFCC flipped to PIT +6.5. The 37.5 total remained stable. Individual quote times and feed independence are otherwise unverified; no full-board audit timestamp or calibrated cover probabilities are claimed. Sources: https://fanduel.com/research/nfl-odds-week-14-schedule-betting-odds-for-every-game ; https://fantasydata.com/nfl/odds ; https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/ ; https://sports.yahoo.com/nfl/betting/article/nfl-week-14-odds-betting-full-list-of-week-14-spreads-162152308.html ; https://linesmart.app/nfl/games/pittsburgh-steelers-at-jacksonville-jaguars-2026-12-14/";
 export const week14Standing = {correct:88,rank:82,leaderCorrect:114,note:"Dec 8 user screenshot; Week 13 vibes 5/14."};
 export const week14SubmittedCard = {confirmedDate:"2026-12-08",confirmationSource:"Mike confirmed submitted in chat; interpreted as the displayed FFCC card and 41-point tiebreaker",picks:{"MIN-NE":"NE +5.5","KC-CIN":"CIN +3.5","ATL-CLE":"ATL +4.5","TEN-DET":"TEN +8.5","CHI-MIA":"CHI -16.5","DEN-NYJ":"NYJ +3.5","IND-PHI":"IND +3.5","HOU-WAS":"HOU -2.5","NO-CAR":"NO +5.5","TB-BAL":"TB +2.5","LAC-LV":"LAC +3.5","LAR-SF":"SF -5.5","NYG-SEA":"NYG +7.5","BUF-GB":"BUF -2.5","PIT-JAX":"JAX -6.5"} as Record<string,string>,tiebreaker:"41",note:"Immutable submitted baseline; later FFCC recommendations must remain separate. User confirmation, not direct SZN verification."};
 export const week14ConfirmedEdits = {confirmedAt:"2026-12-11T10:22:00-05:00",confirmationSource:"Mike replied Updated after the Friday three-flip alert; user confirmation, not direct SZN verification",picks:{"TEN-DET":"DET -8.5","CHI-MIA":"MIA +16.5","NYG-SEA":"SEA -7.5"} as Record<string,string>,note:"Confirmed subsequent edits tracked separately from the immutable Dec. 8 submitted card. This confirmation does not establish that the PIT–JAX tiebreaker changed from 41 to 39."};
@@ -256,17 +256,17 @@ export const week14PoolGames: Week9PoolGame[] = [
     "kickoff": "8:15 PM",
     "away": "PIT",
     "home": "JAX",
-    "poolPick": "JAX",
-    "poolLine": -6.5,
+    "poolPick": "PIT",
+    "poolLine": 6.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "JAX",
     "poolSpread": 6.5,
-    "marketLabel": "Dec 13 10:16 PM ET recheck: six-book board held JAX -6.5 with prices approximately balanced (PIT -110 to -113; JAX -107 to -110). The side stays JAX as a provisional tie choice; consensus total fell to 37.5.",
+    "marketLabel": "Dec 14 12:40 PM ET recheck: 10 of 12 reviewed books dealt JAX -6; FanDuel and BetRivers offered the exact pool line with PIT +6.5 priced -120 and -115. Consensus total remained 37.5.",
     "marketTotal": 37.5,
     "confidence": 1,
-    "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Fresh exact-line pricing remains essentially balanced, so Jacksonville stays the provisional tie choice. The total drop creates a separate tiebreaker change from 39 to 38.",
-    "watch": "Review fresh independent exact-line prices, official injuries, weather and actual pool locks while edits remain available."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip to Pittsburgh +6.5. The broad market moved to JAX -6, giving Pittsburgh the extra half point at the fixed pool number, and both exact-line books charge meaningful juice for PIT +6.5. Jacksonville’s home-field scoring ceiling and Pittsburgh’s secondary absences are the strongest countercase, so the edge remains modest rather than high confidence.",
+    "watch": "Recheck inactives, weather and exact-line pricing before the 8:15 PM ET kickoff; reverse only if the market returns to a balanced JAX -6.5 board."
   }
 ];
 export const week14InitialCard = {
@@ -289,5 +289,6 @@ export const week14InitialCard = {
 export const week14RecommendationChanges = [
   {game:"TEN-DET",oldPick:"TEN +8.5",newPick:"DET -8.5",changedAt:"2026-12-11T10:17:00-05:00",evidence:"Friday consensus DET -9.5 makes frozen DET -8.5 one point favorable; Detroit offensive strength outweighs the Gibbs/Sewell and backdoor countercase, with uncalibrated edge size."},
   {game:"CHI-MIA",oldPick:"CHI -16.5",newPick:"MIA +16.5",changedAt:"2026-12-11T10:17:00-05:00",evidence:"Friday consensus CHI -15.5 makes frozen MIA +16.5 one point favorable; low total and wind improve backdoor value, though Miami’s offense is the major countercase."},
-  {game:"NYG-SEA",oldPick:"NYG +7.5",newPick:"SEA -7.5",changedAt:"2026-12-11T10:17:00-05:00",evidence:"Friday consensus SEA -8 to -8.5 moved through the frozen number; Seattle’s health and New York’s offensive availability concerns support the favorite, with low-total backdoor risk."}
+  {game:"NYG-SEA",oldPick:"NYG +7.5",newPick:"SEA -7.5",changedAt:"2026-12-11T10:17:00-05:00",evidence:"Friday consensus SEA -8 to -8.5 moved through the frozen number; Seattle’s health and New York’s offensive availability concerns support the favorite, with low-total backdoor risk."},
+  {game:"PIT-JAX",oldPick:"JAX -6.5",newPick:"PIT +6.5",changedAt:"2026-12-14T12:40:00-05:00",evidence:"Ten of 12 reviewed books dealt JAX -6, while the two exact -6.5 books priced PIT +6.5 at -115 and -120. The frozen half point and low 37.5 total favor Pittsburgh; Jacksonville’s home ceiling and Pittsburgh secondary injuries are the strongest countercase."}
 ] as const;
