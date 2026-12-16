@@ -6,7 +6,7 @@ export const week15ReviewedAt = "";
 export const week15ReviewedLabel = "";
 export const week15PoolName = "The SZN · NFL Super Pick'em · NFL-575";
 export const week15PoolStatus = "All 16 exact frozen Week 15 lines were verified from user screenshots. Initial FFCC recommendations were delivered Dec. 15; no SZN submission is confirmed.";
-export const week15MarketAsOf = "Initial Tuesday market screen performed Dec. 15 using The Odds Gap, FreeOdds and historical FanDuel Research snapshots. Houston moved from frozen +2.5 to market favorite after Trevor Lawrence entered concussion protocol; Indianapolis +1.5 and New York Giants -2.5 also appeared favorable versus initial market numbers. Exact quote timestamps, source independence, complete two-sided de-vig consensus and full independent matchup audit remain pending. No calibrated cover probabilities are claimed.";
+export const week15MarketAsOf = "Initial Tuesday market screen performed Dec. 15 using The Odds Gap, FreeOdds and historical FanDuel Research snapshots. Houston moved from frozen +2.5 to market favorite after Trevor Lawrence entered concussion protocol; Indianapolis +1.5 and New York Giants -2.5 also appeared favorable versus initial market numbers. On Dec. 16 at 7:00 AM ET, a 12-book screen showed New York -4.5 consensus after Kedon Slovis was named Arizona's starter; DraftKings and FanDuel exact -3.5 prices favored the Jets, triggering an FFCC flip to NYJ -3.5. Full-board exact quote coverage and independent matchup audit remain pending. No calibrated cover probabilities are claimed.";
 export const week15Standing = {correct:99,rank:71,leaderCorrect:124,note:"Dec 15 user screenshots after an 11/15 Week 14 result."};
 export const week15SubmittedCard = {confirmedDate:"",confirmationSource:"No Week 15 submission confirmed",picks:{} as Record<string,string>,tiebreaker:"",note:"Initial FFCC advice only; do not treat as submitted until Mike confirms."};
 export const week15PendingPoolGames: {day:string;kickoff:string;away:string;home:string;mikeVibe:string;reason:string}[] = [];
@@ -204,17 +204,17 @@ export const week15PoolGames: Week9PoolGame[] = [
     "kickoff": "4:05 PM",
     "away": "NYJ",
     "home": "ARI",
-    "poolPick": "ARI",
-    "poolLine": 3.5,
+    "poolPick": "NYJ",
+    "poolLine": -3.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "NYJ",
     "poolSpread": 3.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
-    "confidence": 1,
-    "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Arizona gets the hook above 3 at home. The Jets' defensive advantage is the strongest countercase.",
-    "watch": "Recheck both quarterback situations and exact +3.5 pricing."
+    "marketLabel": "Dec 16 · 7:00 AM ET: 12-book market centered on NYJ -4.5; DraftKings/FanDuel exact -3.5 priced NYJ -103/+100 versus ARI -117/-120.",
+    "marketTotal": 43.5,
+    "confidence": 2,
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Use New York -3.5 instead of Arizona +3.5. The broad market moved to Jets -4.5 after Kedon Slovis was named Arizona's starter, while the live exact frozen line priced New York more favorably. Arizona's home field and backdoor path in a 43.5 total are the countercase.",
+    "watch": "Recheck Arizona quarterback confirmation, offensive-line reports and exact -3.5 pricing before the pool-wide lock."
   },
   {
     "day": "Sun",
@@ -303,4 +303,6 @@ export const week15InitialCard = {
   "DET-MIN": "DET +3.5",
   "NE-KC": "KC -10.5"
 } as const;
-export const week15RecommendationChanges: {game:string;oldPick:string;newPick:string;changedAt:string;evidence:string}[] = [];
+export const week15RecommendationChanges: {game:string;oldPick:string;newPick:string;changedAt:string;evidence:string}[] = [
+  {game:"NYJ @ ARI",oldPick:"ARI +3.5",newPick:"NYJ -3.5",changedAt:"2026-12-16T08:17:00-05:00",evidence:"At 7:00 AM ET, the 12-book market centered on NYJ -4.5 after Kedon Slovis was named Arizona's starter. DraftKings/FanDuel exact -3.5 prices favored NYJ (-103/+100) over ARI (-117/-120). Frozen-number advantage; size uncalibrated."}
+];
