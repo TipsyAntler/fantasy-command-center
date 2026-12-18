@@ -6,11 +6,11 @@ export const week15ReviewedAt = "";
 export const week15ReviewedLabel = "";
 export const week15PoolName = "The SZN · NFL Super Pick'em · NFL-575";
 export const week15PoolStatus = "All 16 exact frozen Week 15 lines were verified from user screenshots. Initial FFCC recommendations were delivered Dec. 15; no SZN submission is confirmed.";
-export const week15MarketAsOf = "Initial Tuesday market screen performed Dec. 15 using The Odds Gap, FreeOdds and historical FanDuel Research snapshots. Houston moved from frozen +2.5 to market favorite after Trevor Lawrence entered concussion protocol; Indianapolis +1.5 and New York Giants -2.5 also appeared favorable versus initial market numbers. On Dec. 16 at 7:00 AM ET, a 12-book screen showed New York -4.5 consensus after Kedon Slovis was named Arizona's starter; DraftKings and FanDuel exact -3.5 prices favored the Jets, triggering an FFCC flip to NYJ -3.5. Full-board exact quote coverage and independent matchup audit remain pending. No calibrated cover probabilities are claimed.";
+export const week15MarketAsOf = "Friday Dec. 18 market refresh: a broad consensus screen at 7:14 AM ET confirmed IND had flipped to roughly -1 versus frozen +1.5, HOU was about -3 versus frozen +2.5, NYJ had extended to roughly -5.5 versus frozen -3.5, NYG was -3 versus frozen -2.5, DEN was -7 versus frozen -6.5, MIN was -4.5 versus frozen DET +3.5, and BUF was -3 versus frozen -2.5. Current exact-line and broad-market evidence supports the existing card and the Dec. 16 ARI-to-NYJ flip; no additional pick change is warranted yet. Friday final injury designations and complete same-line two-sided pricing remain pending. No calibrated cover probabilities are claimed.";
 export const week15Standing = {correct:99,rank:71,leaderCorrect:124,note:"Dec 15 user screenshots after an 11/15 Week 14 result."};
 export const week15SubmittedCard = {confirmedDate:"",confirmationSource:"No Week 15 submission confirmed",picks:{} as Record<string,string>,tiebreaker:"",note:"Initial FFCC advice only; do not treat as submitted until Mike confirms."};
 export const week15PendingPoolGames: {day:string;kickoff:string;away:string;home:string;mikeVibe:string;reason:string}[] = [];
-export const week15Tiebreaker = {matchup:"NE @ KC",earlyFfccTarget:"39",currentMarketTotal:"38.5–39.5",note:"Initial target based on Tuesday market range. Required SZN field was blank in the screenshots; no submission confirmed."};
+export const week15Tiebreaker = {matchup:"NE @ KC",earlyFfccTarget:"39",currentMarketTotal:"37.5–39.5",note:"The initial 39 remains within Friday’s 37.5–39.5 market range. Required SZN field was blank in the screenshots; no submission confirmed."};
 export const week15PoolGames: Week9PoolGame[] = [
   {
     "day": "Thu",
