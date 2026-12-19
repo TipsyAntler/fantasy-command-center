@@ -2,15 +2,15 @@ import type { Week9PoolGame } from "./pickem-week9";
 export const week15Number = 15;
 export const week15CapturedAt = "2026-12-15T10:23:00-05:00";
 export const week15CapturedLabel = "Dec 15 · 10:23 AM ET · user screenshots";
-export const week15ReviewedAt = "";
-export const week15ReviewedLabel = "";
+export const week15ReviewedAt = "2026-12-19T01:24:00-05:00";
+export const week15ReviewedLabel = "Dec 19 · 1:24 AM ET · full-board market and matchup review";
 export const week15PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week15PoolStatus = "All 16 exact frozen Week 15 lines were verified from user screenshots. Initial FFCC recommendations were delivered Dec. 15; no SZN submission is confirmed.";
-export const week15MarketAsOf = "Friday Dec. 18 market refresh: a broad consensus screen at 7:14 AM ET confirmed IND had flipped to roughly -1 versus frozen +1.5, HOU was about -3 versus frozen +2.5, NYJ had extended to roughly -5.5 versus frozen -3.5, NYG was -3 versus frozen -2.5, DEN was -7 versus frozen -6.5, MIN was -4.5 versus frozen DET +3.5, and BUF was -3 versus frozen -2.5. Current exact-line and broad-market evidence supports the existing card and the Dec. 16 ARI-to-NYJ flip; no additional pick change is warranted yet. Friday final injury designations and complete same-line two-sided pricing remain pending. No calibrated cover probabilities are claimed.";
+export const week15PoolStatus = "All 16 frozen lines verified; the 15 remaining games have been rechecked against multi-book markets, opponent-adjusted matchup ranks, official injury reports and stadium forecasts. Thursday FFCC advice covered. Two documented flips; no SZN submission confirmed. Complete alternate-line and calibrated cover-model data remain unavailable.";
+export const week15MarketAsOf = "Dec 19 overnight review: six named sportsbook rows per remaining matchup, proportional no-vig medians only at identical frozen half-point, no inferred cover percentages from moneyline or alternate spreads. Source: SportsFBI matchup boards retrieved 1:14–1:24 AM ET; individual quote timestamps and feed independence unverified. Cross-check: SharpFish (https://sharpfishanalytics.com/nfl/2026/week-15), including DET-MIN Fri 7:33 PM ET. Matchup evidence: opponent-adjusted overall/pass/run/pressure/explosive rankings (https://www.sharpfootballanalysis.com/stats-nfl/nfl-matchups/); NFL official Friday designations (https://www.nfl.com/news/nfl-week-15-injury-report-2026-season); Thursday team coverage (https://www.nfl.com/news/nfl-picks-week-15-2026-nfl-season); Dec18 forecast (https://dknetwork.draftkings.com/2026/12/18/nfl-week-15-weather-forecast/). Independent calibrated ATS model, full exact alternative quotes, complete scheme/possession distributions and final Monday injury designations remain unavailable. NFL-575 commissioners’ public September posting confirms Sunday 1 PM ET deadline for remaining picks (https://www.reddit.com/r/NFLSurvivor/comments/1w11cxt/16th_annual_nfl_super_pickem_pool_ats_top_2/); Saturday games should be treated as locked by their kickoff or earlier actual lock. No SZN submission assumed.";
 export const week15Standing = {correct:99,rank:71,leaderCorrect:124,note:"Dec 15 user screenshots after an 11/15 Week 14 result."};
 export const week15SubmittedCard = {confirmedDate:"",confirmationSource:"No Week 15 submission confirmed",picks:{} as Record<string,string>,tiebreaker:"",note:"Initial FFCC advice only; do not treat as submitted until Mike confirms."};
 export const week15PendingPoolGames: {day:string;kickoff:string;away:string;home:string;mikeVibe:string;reason:string}[] = [];
-export const week15Tiebreaker = {matchup:"NE @ KC",earlyFfccTarget:"39",currentMarketTotal:"37.5–39.5",note:"The initial 39 remains within Friday’s 37.5–39.5 market range. Required SZN field was blank in the screenshots; no submission confirmed."};
+export const week15Tiebreaker = {matchup:"NE @ KC",earlyFfccTarget:"39",currentMarketTotal:"37.5–38",note:"Dec 19 overnight: five of six book totals 37.5, BetRivers 38. Gusts and Patriots QB uncertainty support lower scoring. 39 remains the initial advice; the one-point difference from rounded consensus is not material enough to send a new action absent stronger evidence. Actual submitted value unconfirmed. Make any edits before Sunday 1 PM ET or earlier pool lock."};
 export const week15PoolGames: Week9PoolGame[] = [
   {
     "day": "Thu",
@@ -22,12 +22,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "SF",
     "poolSpread": 11.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
+    "marketLabel": "Final SF 31–21 LAC (Chargers official Dec 17 recap). FFCC LAC +11.5 covered; actual SZN pick unconfirmed.",
     "marketTotal": null,
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "The double-digit home underdog gets meaningful cushion on a four-day turnaround. San Francisco's superior roster and blowout path are the countercase.",
-    "watch": "Recheck short-week injuries, offensive-line availability and exact-line prices before Thursday lock."
+    "rationale": "San Francisco had the superior efficiency and protection matchup; Los Angeles stayed within the 11.5-point cushion in the final. No retrospective change to the initial side.",
+    "watch": "Locked; record FFCC advice only."
   },
   {
     "day": "Sat",
@@ -39,12 +39,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "SEA",
     "poolSpread": 11.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). FD/DK/MGM/CZR/Fanatics at SEA -11.5: -106/-108/-108/-105/-110 vs PHI +11.5 -114/-111/-110/-115/-110; median PHI de-vig 50.3%. BR SEA -13. Source: https://sportsfbi.com/nfl/preview/sea-phi-2026-12-19.",
+    "marketTotal": 39,
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Philadelphia's home field and large backdoor window support taking the points. Seattle's defensive pressure and short-week matchup edge are the countercase.",
-    "watch": "Recheck quarterback and offensive-line reports, weather and exact-line pricing before Saturday lock."
+    "rationale": "SEA has the clear defensive mismatch against Philadelphia’s passing offense and Milton’s inconsistent production. Philly can slow Seattle’s rushing attack; lower total, home field and late scoring make the large margin fragile. Seattle’s depleted defensive depth and Charbonnet question are countervailing, but no strong incremental cover signal.",
+    "watch": "Saturday 5 PM kickoff; treat as locked at kickoff or earlier pool lock. Verify Charbonnet and PHI center."
   },
   {
     "day": "Sat",
@@ -56,12 +56,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "BUF",
     "poolSpread": 2.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). FD/Fanatics BUF -3.5 +100 vs CHI +3.5 -120; DK BUF -3 -115 vs CHI +3 -104; MGM/CZR -3 -118 vs +3 -102; BR -3 -114 vs +3 -107. Source: https://sportsfbi.com/nfl/preview/chi-buf-2026-12-19.",
+    "marketTotal": 56.5,
     "confidence": 1,
-    "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Buffalo is favored below the key 3 at home. Chicago's ability to sustain drives and create a one-score finish is the strongest countercase.",
-    "watch": "Recheck both teams' six-day injury reports, weather and exact -2.5 pricing."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Chicago’s rushing offense has a favorable matchup against Buffalo’s run defense, so a sustained Bears drive can keep this tight. Buffalo’s explosive passing/rushing combination has paths to separate, while Chicago’s injuries at tackle and TE complicate protection and drive continuity. Frozen -2.5 wins at a three-point Buffalo victory.",
+    "watch": "Saturday 8:20 PM kickoff; recheck wind/snow and Rousseau."
   },
   {
     "day": "Sun",
@@ -73,12 +73,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "GB",
     "poolSpread": 13.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). FD/Fanatics GB -13.5 -115 vs MIA +13.5 -105; CZR -112/-107; BR -108/-114; DK/MGM GB -14 -106/-105 vs MIA +14 -113/-112. Exact-price median MIA 49.2%; market slightly favors GB but mixed. Source: https://sportsfbi.com/nfl/preview/mia-gb-2026-12-20.",
+    "marketTotal": 42.5,
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Miami receives nearly two touchdowns, preserving backdoor value despite Green Bay's major team-quality advantage.",
-    "watch": "Recheck Miami quarterback availability, Lambeau weather and whether the market crosses 14."
+    "rationale": "Green Bay’s passing advantage and Miami’s weak protection can create a two-score lead. Miami’s QB uncertainty makes the dog fragile, but Willis potentially returning and Packers interior defensive absences create a plausible clock-running/backdoor path. Breezy cold weather may limit explosive plays. No robust new signal sufficient to overcome close market; retain provisionally.",
+    "watch": "Verify Willis and Banks, monitor any clear market move across 14."
   },
   {
     "day": "Sun",
@@ -90,12 +90,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "TEN",
     "poolSpread": 1.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). FD/DK/CZR/BR IND -1.5; MGM/Fanatics IND -1. Pool IND +1.5. No opposing exact alternate pairs captured. Source: https://sportsfbi.com/nfl/preview/ind-ten-2026-12-20.",
+    "marketTotal": 48,
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "The initial market made Indianapolis a slight favorite, while the pool gives the Colts 1.5 points. Tennessee's home-field and trench matchup are the countercase.",
-    "watch": "Recheck quarterback and offensive-line reports plus current consensus."
+    "rationale": "Indianapolis’s best offensive route is the ground game against a weak Tennessee defense, but its passing offense is inefficient. Tennessee can counter with its own run game, although three starting-line injury questions could constrain it. A competitive, low-margin script makes getting +1.5 when IND is favored especially useful.",
+    "watch": "Tennessee line status, Indianapolis pass rush and prelock market."
   },
   {
     "day": "Sun",
@@ -107,12 +107,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "NYG",
     "poolSpread": 2.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). Six books NYG -3; FD -105 vs CLE +3 -115, DK -104/-115, MGM -102/-118, CZR -103/-118, Fanatics -110/-110, BR -120/-110. Source: https://sportsfbi.com/nfl/preview/cle-nyg-2026-12-20.",
+    "marketTotal": 41.5,
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "Initial markets commonly showed New York -3, so the frozen -2.5 avoids the key 3. Cleveland's defensive ceiling is the countercase.",
-    "watch": "Recheck quarterback status, offensive-line availability and exact -2.5 prices."
+    "rationale": "Cleveland’s defense creates meaningful resistance to New York’s passing game and can force a low-score finish. Judkins out and Cleveland’s poor protection against the Giants reduce its offensive options; New York also lost a tackle. Frozen -2.5 benefits if the Giants win a field-goal game.",
+    "watch": "Boston status and NYG protection; exact market may shift."
   },
   {
     "day": "Sun",
@@ -124,12 +124,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "PIT",
     "poolSpread": 2.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). PIT -2.5 FD -115, DK -118, MGM -112, CZR -118, Fanatics -115 vs BAL +2.5 -105/-102/-105/-103/-105; median 51.1% PIT. BR PIT -3. Source: https://sportsfbi.com/nfl/preview/bal-pit-2026-12-20.",
+    "marketTotal": 39.5,
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Pittsburgh is favored below the key 3 at home in a divisional game. Baltimore's explosive-play ceiling is the strongest countercase.",
-    "watch": "Recheck quarterback and secondary availability plus exact -2.5 pricing."
+    "rationale": "Pittsburgh’s defensive matchup limits Baltimore’s explosive plays, and Ravens secondary/pass-rush losses may help Pittsburgh’s weak passing attack. Baltimore has a path through the run and Pittsburgh’s own secondary injuries. Modest wind and uncertain kickers increase variance in a low-scoring rivalry; exact price supports PIT below three.",
+    "watch": "Kicker and weather checks before pool deadline."
   },
   {
     "day": "Sun",
@@ -141,12 +141,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "TB",
     "poolSpread": 6.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). All six -6.5 TB; FD -110/-110, DK -110/-109, MGM -110/-108, CZR -112/-108, Fanatics -115/-105, BR -110/-112 (TB/NO). Median TB 50.2%. Source: https://sportsfbi.com/nfl/preview/no-tb-2026-12-20.",
+    "marketTotal": 42.5,
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Tampa Bay stays below the key 7 against a New Orleans offense with quarterback uncertainty. Defensive injuries and divisional volatility are the countercase.",
-    "watch": "Recheck the Saints quarterback decision, Tampa defensive injuries and exact -6.5 pricing."
+    "rationale": "Tampa’s defense has an advantage against the Saints’ poor rushing offense, compounded by Shough ruled out. Tampa can sustain drives through its stronger protection against New Orleans, but Irving’s absence and Tampa’s defensive injuries could make a late Saints score costly. Moderate conditions, no line-driven change.",
+    "watch": "Verify QB starter, Anzalone and Saints linebackers."
   },
   {
     "day": "Sun",
@@ -158,12 +158,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "WAS",
     "poolSpread": 5.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). Six books WAS -5.5; exact pairs WAS/ATL FD -110/-110, DK -108/-111, MGM -110/-108, CZR -114/-106, Fanatics -110/-110, BR -114/-108; median WAS 50.1%. Source: https://sportsfbi.com/nfl/preview/atl-wsh-2026-12-20.",
+    "marketTotal": 41.5,
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Washington's offensive ceiling and home field support the favorite, but Atlanta's rushing path and backdoor exposure keep confidence modest.",
-    "watch": "Recheck Jayden Daniels, both offensive lines and exact-line pricing."
+    "rationale": "Washington’s offensive efficiency is superior to Atlanta’s, but Falcons pass pressure threatens the Commanders’ line, especially if Cosmi cannot go. Atlanta’s run attack and protection offer a route to keep it close; trailing may expose weak Falcons passing. Little weather effect; balanced exact prices favor retaining existing choice.",
+    "watch": "Check Cosmi and Atlanta RB status."
   },
   {
     "day": "Sun",
@@ -175,12 +175,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "CIN",
     "poolSpread": 3.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). CAR +3.5 FD -120, DK -117, MGM -112, CZR -110, Fanatics -110, BR -109 vs CIN -3.5 +100/-103/-105/-109/-110/-113; median 50.4% CAR. Source: https://sportsfbi.com/nfl/preview/cin-car-2026-12-20.",
+    "marketTotal": 55.5,
     "confidence": 1,
-    "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Carolina gets the hook above 3 at home. Cincinnati's passing-game ceiling is the strongest countercase.",
-    "watch": "Recheck quarterback and receiver availability, weather and exact +3.5 prices."
+    "signal": "SMALL EXACT-LINE PRICE LEAN",
+    "rationale": "Cincinnati’s passing attack has a large structural advantage, but Carolina’s running and explosive offense can attack a weak Bengals defense and sustain a shootout. Carolina’s tackle/guard and corner injury questions are credible blowout risks. Mild weather preserves both offenses' upside; the hook protects a three-point defeat.",
+    "watch": "Reassess Ekwonu, Lewis and Horn before early lock."
   },
   {
     "day": "Sun",
@@ -192,12 +192,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "JAX",
     "poolSpread": 2.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). FD/DK/CZR HOU -3.5; MGM/Fanatics -4; BR -4.5. Pool HOU +2.5; no exact alternate pair. Lawrence now officially out. Source: https://sportsfbi.com/nfl/preview/jax-hou-2026-12-20.",
+    "marketTotal": 40.5,
     "confidence": 1,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "Houston receives 2.5 despite the market flipping Houston to favorite after Trevor Lawrence entered concussion protocol. Jacksonville's defense and a Lawrence clearance are the countercase.",
-    "watch": "Track Lawrence through protocol and recheck the market; a full clearance with no restriction is the main reversal trigger."
+    "rationale": "Jacksonville's defense can disrupt Houston’s ground game and protection, so this is no certainty. But losing Lawrence changes how the Jaguars can answer Houston’s pressure; Houston can win via shorter possessions and the Texans’ own OL questions can keep a close JAX win possible. Roof likely closed. The wide frozen line gap dominates, even accounting for that countercase.",
+    "watch": "Monitor Houston tackles and Jacksonville replacement QB; Lawrence ruled out."
   },
   {
     "day": "Sun",
@@ -209,12 +209,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "NYJ",
     "poolSpread": 3.5,
-    "marketLabel": "Dec 16 · 7:00 AM ET: 12-book market centered on NYJ -4.5; DraftKings/FanDuel exact -3.5 priced NYJ -103/+100 versus ARI -117/-120.",
-    "marketTotal": 43.5,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). All six NYJ -5.5; FD/CZR -105/-106 against ARI +5.5 -115/-113, DK -109/-110, MGM -108/-110, Fanatics -110/-110, BR -114/-108. Prior Dec16 flip recorded separately. Source: https://sportsfbi.com/nfl/preview/nyj-ari-2026-12-20.",
+    "marketTotal": 43,
     "confidence": 2,
     "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
-    "rationale": "Use New York -3.5 instead of Arizona +3.5. The broad market moved to Jets -4.5 after Kedon Slovis was named Arizona's starter, while the live exact frozen line priced New York more favorably. Arizona's home field and backdoor path in a 43.5 total are the countercase.",
-    "watch": "Recheck Arizona quarterback confirmation, offensive-line reports and exact -3.5 pricing before the pool-wide lock."
+    "rationale": "Jets’ rushing and protection have favorable Arizona matchups while Arizona’s normal ground and protection ranks are also strong versus NYJ. With Slovis named starter, Arizona’s already limited explosive production is exposed in trailing scripts; Jets OL injury is a counterweight. New market widens the previous frozen-line edge, not a new flip.",
+    "watch": "Check Beck/Slovis, Love and Jets tackle."
   },
   {
     "day": "Sun",
@@ -226,12 +226,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "DEN",
     "poolSpread": 6.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). FD DEN -6.5 -120 vs LV +6.5 +100 (52.2% de-vig from one book); DK/MGM/CZR/Fanatics/BR DEN -7. Source: https://sportsfbi.com/nfl/preview/den-lv-2026-12-20.",
+    "marketTotal": 45,
     "confidence": 1,
-    "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Denver stays below the key 7 and has the stronger overall profile. Divisional familiarity and a low-total backdoor are the countercase.",
-    "watch": "Recheck Denver's offensive line, Raiders quarterback status and exact -6.5 pricing."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Denver’s rushing/protection advantage versus the Raiders’ weak front and defense gives it a clear path to control. Las Vegas faces strong defense, but Bowers’ return and Denver edge injury improve the Raiders' ability to sustain enough offense for a late cover. The pool avoids seven; roof eliminates weather.",
+    "watch": "Check Raiders OL and Denver personnel before lock."
   },
   {
     "day": "Sun",
@@ -243,29 +243,29 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "LAR",
     "poolSpread": 3.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). LAR -3.5 FD -115, DK -113, MGM -110, CZR -108, Fanatics -115 vs DAL +3.5 -105/-106/-108/-112/-105; median LAR 50.8%. BR LAR -4. Source: https://sportsfbi.com/nfl/preview/dal-lar-2026-12-20.",
+    "marketTotal": 51.5,
     "confidence": 1,
     "signal": "SMALL EXACT-LINE PRICE LEAN",
-    "rationale": "Los Angeles' offensive efficiency and home matchup support laying the hook. Dallas' extra rest and pass-rush ceiling are the countercase.",
-    "watch": "Recheck both offensive lines, skill-player availability and exact -3.5 prices."
+    "rationale": "Rams’ top-ranked rushing offense faces a poor Dallas run defense, allowing ball control and a multi-score path. Dallas has a dangerous passing attack, pass rush and extra rest, so a shootout or late cover remains very plausible; Garrett’s injury uncertainty matters. Keep small exact-price lean.",
+    "watch": "Recheck Garrett and Ferguson; sustained LAR market deterioration would reopen."
   },
   {
     "day": "Sun",
     "kickoff": "8:20 PM",
     "away": "DET",
     "home": "MIN",
-    "poolPick": "DET",
-    "poolLine": 3.5,
+    "poolPick": "MIN",
+    "poolLine": -3.5,
     "mikeVibe": "Not provided",
     "poolFavorite": "MIN",
     "poolSpread": 3.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). Dec18 7:33 PM ET SharpFish: 8/10 named books MIN -4.5 (three share one feed), others -4. Dec19 retrieval SportsFBI six books -4/-4.5. Earlier Dec18 6:33 AM Caesars exact MIN -3.5 -117 vs DET +3.5 -103 (51.5% de-vig; single historical pair, not current). Source: https://sportsfbi.com/nfl/preview/det-min-2026-12-20.",
+    "marketTotal": 44.5,
     "confidence": 1,
-    "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Detroit gets more than a field goal in a high-variance divisional game. Minnesota's home-field and pressure matchup are the countercase.",
-    "watch": "Track Jahmyr Gibbs and both offensive lines; recheck exact +3.5 pricing."
+    "signal": "FROZEN-NUMBER ADVANTAGE · UNCALIBRATED SIZE",
+    "rationale": "Flip to MIN -3.5. Detroit’s efficient offense and Gibbs’ return can support a close game, but with Sewell out previously and Miller/Cochran/Manu now formally out, that offense is unusually vulnerable to Minnesota’s pressure package; strong Minnesota defense can disrupt both high-value passing and rushing opportunities. Vikings offense is relatively weak, so a Detroit cover remains plausible. The market remained -4 to -4.5 after final designations and Gibbs’ clearance; this confirms the frozen-number advantage without assuming extra injury value beyond prices.",
+    "watch": "Only if editable, by Sunday 1 PM ET or earlier; recheck line and Hockenson. Dome."
   },
   {
     "day": "Mon",
@@ -277,12 +277,12 @@ export const week15PoolGames: Week9PoolGame[] = [
     "mikeVibe": "Not provided",
     "poolFavorite": "KC",
     "poolSpread": 10.5,
-    "marketLabel": "Dec 15 initial market screen; quote timestamps, feed independence and full same-line de-vig consensus remain pending.",
-    "marketTotal": null,
+    "marketLabel": "Dec 19 · 1:14–1:24 AM ET retrieval; SportsFBI sportsbook board (individual quote timestamps unavailable). FD/DK/MGM exact KC -10.5 -110 vs NE +10.5 -110/-109/-108 (median KC 50.1%); CZR/Fanatics KC -11, BR -10. Five books total 37.5; BR 38. Source: https://sportsfbi.com/nfl/preview/ne-kc-2026-12-21.",
+    "marketTotal": 37.5,
     "confidence": 1,
     "signal": "NO MEASURED EDGE · PROVISIONAL TIE CHOICE",
-    "rationale": "Kansas City's home-field and defensive advantage support the favorite, but New England's long-rest backdoor path keeps this close.",
-    "watch": "Recheck quarterback status, weather and market pricing before the verified pool-wide lock; do not assume Monday edits remain open."
+    "rationale": "Kansas City’s passing and explosive-play edge over New England faces a weather headwind, while the Patriots’ run offense meets a strong Chiefs front. Maye remains sidelined and DeVito limited, making sustained NE drives difficult; a lower-total game raises underdog backdoor value and limits margin. Current exact prices balanced; no verified reason to flip.",
+    "watch": "Monday practice status incomplete; check Saturday reports and Arrowhead gusts before Sunday overall deadline."
   }
 ];
 export const week15InitialCard = {
@@ -304,5 +304,6 @@ export const week15InitialCard = {
   "NE-KC": "KC -10.5"
 } as const;
 export const week15RecommendationChanges: {game:string;oldPick:string;newPick:string;changedAt:string;evidence:string}[] = [
-  {game:"NYJ @ ARI",oldPick:"ARI +3.5",newPick:"NYJ -3.5",changedAt:"2026-12-16T08:17:00-05:00",evidence:"At 7:00 AM ET, the 12-book market centered on NYJ -4.5 after Kedon Slovis was named Arizona's starter. DraftKings/FanDuel exact -3.5 prices favored NYJ (-103/+100) over ARI (-117/-120). Frozen-number advantage; size uncalibrated."}
+  {game:"NYJ @ ARI",oldPick:"ARI +3.5",newPick:"NYJ -3.5",changedAt:"2026-12-16T08:17:00-05:00",evidence:"At 7:00 AM ET, the 12-book market centered on NYJ -4.5 after Kedon Slovis was named Arizona's starter. DraftKings/FanDuel exact -3.5 prices favored NYJ (-103/+100) over ARI (-117/-120). Frozen-number advantage; size uncalibrated."},
+  {game:"DET @ MIN",oldPick:"DET +3.5",newPick:"MIN -3.5",changedAt:"2026-12-19T01:24:00-05:00",evidence:"After Friday final injury designations confirmed Miller and Cochran out, with Sewell already sidelined and Manu still unavailable, SharpFish at 7:33 PM ET showed eight of ten named books MIN -4.5, others -4 (three share a feed). Saturday six-book screen confirmed -4 to -4.5. Gibbs cleared, and Detroit’s elite offense and Minnesota’s weak offense are the countercase. Frozen-number advantage; size uncalibrated."}
 ];
