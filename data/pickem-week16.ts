@@ -1,16 +1,17 @@
 export const week16Number = 16;
 export const week16CapturedAt = "2026-12-22T09:23:00-05:00";
 export const week16CapturedLabel = "Dec 22 · 9:23 AM ET · SZN screenshots";
-export const week16ReviewedAt: string = "";
-export const week16ReviewedLabel: string = "";
+export const week16ReviewedAt: string = "2026-12-23T17:20:00-05:00";
+export const week16ReviewedLabel: string = "Dec 23 · 5:20 PM ET";
 export const week16PoolName = "The SZN · NFL Super Pick'em · NFL-575";
 export const week16PoolStatus = "First kickoff Thu Dec 24 at 8:15 PM ET. Six games before Sunday. Aim to enter all picks before Thursday kickoff; respect earlier pool deadlines";
-export const week16MarketAsOf = "Dec 22 preliminary screen. Totals and spread cross-check: https://theoddsgap.com/weeklyslate/nfl (retrieved Dec 22, quote times not synchronized). SharpFish game snapshots: one BetRivers feed, excluding Bally and betPARX. Median of proportional de-vig pairs at the frozen spread only; no conversion from other lines. Feed independence not established. Schedule: https://www.nfl.com/schedules/2026/by-week/week-16. Injury, weather and independent matchup audit outstanding.";
+export const week16MarketAsOf = "Dec 23 · Dated SharpFish snapshots, median proportional de-vig at matching spreads only, one BetRivers feed; independence unverified. Totals and line cross-check https://theoddsgap.com/weeklyslate/nfl. NFL Week 16 raw stats https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2016%20Capsules.pdf · weather https://ffbeacon.com/season/weather. Matchup scenarios test the market, not additional model points. No complete opponent-adjusted model, final weekend statuses or confirmed pool-wide cutoff.";
 export const week16Standing = {correct:106,rank:69,leaderCorrect:133,weeklyRank:57,weeklyCorrect:7};
 export const week15VisibleResultsPicks = ["LAC +11.5","PHI +11.5","BUF -2.5","MIA +13.5","IND +1.5","NYG -2.5","PIT -2.5","TB -6.5","WAS -5.5","CAR +3.5"] as const; // Remaining six and tiebreaker not shown.
 export const week16SubmittedCard = {picks:{} as Record<string,string>,tiebreaker:""};
 export const week16PendingPoolGames: {day:string;kickoff:string;away:string;home:string;mikeVibe:string;reason:string}[] = [];
-export const week16Tiebreaker = {matchup:"NYG @ DET",earlyFfccTarget:"49",currentMarketTotal:"49",note:"Dec 22 · The Odds Gap 8 AM ET board, 49 with some 49.5. Revisit Detroit injuries before lock. https://theoddsgap.com/odds/nfl/new-york-giants-vs-detroit-lions"};
+export const week16InitialTotal = "49";
+export const week16Tiebreaker = {matchup:"NYG @ DET",earlyFfccTarget:"50",currentMarketTotal:"50",note:"Dec 23 · 49 → 50. The Odds Gap 5:01 PM ET: Caesars O50 −109 / U50 −110, up from 49. Indoor game; Detroit pressure can kill drives or create short fields. St. Brown uncertain, no separate injury adjustment. https://theoddsgap.com/odds/nfl/new-york-giants-vs-detroit-lions"};
 export const week16InitialCard = [["PHI",7.5],["CHI",-3.5],["DEN",3.5],["LAR",3.5],["IND",7.5],["WAS",7.5],["ATL",3.5],["MIA",4.5],["ARI",6.5],["NYJ",-1.5],["PIT",3.5],["CLE",3.5],["TEN",3.5],["KC",3.5],["JAX",-3.5],["NYG",6.5]] as const;
 export const week16PoolGames = [
   {
@@ -22,11 +23,11 @@ export const week16PoolGames = [
     "poolSpread": 7.5,
     "day": "Thu Dec 24",
     "kickoff": "8:15 PM",
-    "rationale": "A one-touchdown loss still covers in the lowest total on this slate. Short fields from turnovers could erase that cushion.",
-    "watch": "Philadelphia QB and protection on the short week.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:39 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/texans-at-eagles · away spread (away/home odds): DraftKings -7 (-111/-108); FanDuel -7 (-108/-112); BetMGM -7 (-110/-110); Caesars Sportsbook -7 (-105/-114); Fanatics Sportsbook -7 (-110/-110); theScore Bet -7 (-110/-110); Hard Rock Bet -7 (-110/-110); BetRivers -7 (-113/-108).",
-    "marketTotal": 36.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "rationale": "Dec 23 · Rain and Houston’s 85 rushing yards per game make it harder to close out a two-score win with Ingram out. Seven still covers. But Philadelphia has allowed 47 sacks and loses Barkley, Shipley, Milton and Woolen: pressure and short fields could break this open. Carter questionable. https://www.philadelphiaeagles.com/team/app-injury-report/",
+    "watch": "Carter, Dell and any sustained move beyond seven.",
+    "marketLabel": "SharpFish Wed, Dec 23, 5:09 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/texans-at-eagles · away spread (away/home): DraftKings -7 (-113/-106); FanDuel -7 (-120/+100); BetMGM -7 (-115/-105); Caesars Sportsbook -7 (-112/-108); Fanatics Sportsbook -7 (-115/-105); theScore Bet -7 (-110/-110); Hard Rock Bet -7 (-110/-110); BetRivers -7 (-112/-109).",
+    "marketTotal": 36,
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "GB",
@@ -37,11 +38,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Fri Dec 25",
     "kickoff": "1:00 PM",
-    "rationale": "Dec 23: CHI -3.5 → GB +3.5. All eight prices now favor Green Bay, including a three-point loss. GB allows 5.0 yards/play vs Chicago’s 5.9; four Bears DBs estimated out of Tuesday practice vs two Packers CBs. These are cross-checks, not extra points added to the market. Chicago’s 4.3 vs GB’s 3.4 yards/rush matters if gusts limit downfield throws.",
-    "watch": "Recheck Wednesday DB participation and wind (20 mph, gusts 28 forecast). https://www.packers.com/news/packers-bears-injury-report-dec-22-2026 · https://www.teamrankings.com/nfl/matchup/packers-bears-week-16-2026/efficiency · https://ffbeacon.com/season/weather",
-    "marketLabel": "SharpFish Wed, Dec 23, 9:03 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/packers-at-bears · GB +3.5 / CHI -3.5: DraftKings -119/-101; FanDuel -115/-105; BetMGM -112/-105; Caesars -114/-105; Fanatics -115/-105; theScore -120/+100; Hard Rock -115/-105; BetRivers -114/-107. Total: The Odds Gap Dec 23. Prior CHI 50.11%: SharpFish Tue, Dec 22, 9:03 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/packers-at-bears · away spread (away/home odds): DraftKings +3.5 (-112/-107); FanDuel +3.5 (-108/-112); BetMGM +3.5 (-108/-110); Caesars Sportsbook +3.5 (-109/-110); Fanatics Sportsbook +3.5 (-110/-110); theScore Bet +3.5 (-110/-110); Hard Rock Bet +3.5 (-105/-115); BetRivers +4 (-114/-107).",
+    "rationale": "Dec 23 · CHI −3.5 → GB +3.5 this morning. Three Chicago DBs still missed Wednesday; Green Bay’s 264 passing yards per game can exploit that. The counter: two Packers corners missed practice too, and 20 mph wind with gusts to 28 favors Chicago’s 135 vs 80 rushing yards per game. Thieneman returned to full practice. https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+    "watch": "Check final secondary status and Soldier Field gusts.",
+    "marketLabel": "SharpFish Wed, Dec 23, 4:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/packers-at-bears · away spread (away/home): DraftKings +3.5 (-119/-101); FanDuel +3.5 (-115/-105); BetMGM +3.5 (-115/-102); Caesars Sportsbook +3.5 (-114/-105); Fanatics Sportsbook +3.5 (-115/-105); theScore Bet +3 (+100/-120); Hard Rock Bet +3.5 (-115/-105); BetRivers +3.5 (-114/-107).",
     "marketTotal": 48.5,
-    "signal": "SMALL EXACT-LINE · 8 exact pairs, GB median no-vig 51.08%. Independent feeds not guaranteed."
+    "signal": "SMALL EXACT-LINE PRICE LEAN · 7 exact pairs: 51.08% de-vig GB."
   },
   {
     "away": "BUF",
@@ -52,11 +53,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Fri Dec 25",
     "kickoff": "4:30 PM",
-    "rationale": "The pool turns a three-point Buffalo win into a Denver cover. Buffalo is expensive at -3, and a shootout can bypass that margin.",
-    "watch": "Refresh the older quote and check Denver secondary availability.",
-    "marketLabel": "SharpFish Mon, Dec 21, 9:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/bills-at-broncos · away spread (away/home odds): DraftKings -3 (-112/-107); FanDuel -3 (-115/-105); BetMGM -3 (-112/-105); Caesars Sportsbook -3 (-114/-105); Fanatics Sportsbook -3 (-115/-105); theScore Bet -3 (-115/-105); Hard Rock Bet -3 (-110/-110); BetRivers -3 (-114/-107).",
-    "marketTotal": 51.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "rationale": "Dec 23 · Denver’s 42 sacks and only 19 allowed give the home team a path to keep it within a field goal even in calm conditions. Buffalo can neutralize that rush with its ground game (149 yards per game); its third-down advantage makes a Denver deficit dangerous.",
+    "watch": "Denver tackle and secondary availability.",
+    "marketLabel": "SharpFish Wed, Dec 23, 4:54 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/bills-at-broncos · away spread (away/home): DraftKings -3 (-112/-107); FanDuel -3 (-115/-105); BetMGM -3 (-115/-102); Caesars Sportsbook -3 (-114/-105); Fanatics Sportsbook -3 (-115/-105); theScore Bet -3 (-115/-105); Hard Rock Bet -3 (-110/-110); BetRivers -3 (-117/-105).",
+    "marketTotal": 52.5,
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "LAR",
@@ -67,11 +68,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Fri Dec 25",
     "kickoff": "8:15 PM",
-    "rationale": "Near-even prices. Take the field goal cushion in a lower-total divisional game; Seattle pressure could force short fields.",
+    "rationale": "Dec 23 · Both defenses allow under 20 points and the Rams protect well (23 sacks allowed). A field goal loss works. Seattle allows just 91 rushing yards a game and has 40 sacks; forcing obvious passing downs at home could turn this into a two-score game. No weather boost assumed.",
     "watch": "Rams tackle availability and Seattle wind.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:39 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/rams-at-seahawks · away spread (away/home odds): DraftKings +3.5 (-109/-110); FanDuel +3.5 (-110/-110); BetMGM +3.5 (-110/-108); Caesars Sportsbook +3.5 (-109/-110); Fanatics Sportsbook +3.5 (-110/-110); theScore Bet +3.5 (-120/+100); Hard Rock Bet +3.5 (-110/-110); BetRivers +3.5 (-108/-113).",
+    "marketLabel": "SharpFish Wed, Dec 23, 4:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/rams-at-seahawks · away spread (away/home): DraftKings +3.5 (-113/-106); FanDuel +3.5 (-110/-110); BetMGM +3.5 (-112/-105); Caesars Sportsbook +3.5 (-109/-110); Fanatics Sportsbook +3.5 (-115/-105); theScore Bet +3 (+100/-120); Hard Rock Bet +3.5 (-110/-110); BetRivers +3.5 (-109/-112).",
     "marketTotal": 40.5,
-    "signal": "NO MEASURED EDGE · 8 exact pairs, LAR median no-vig 50.00%."
+    "signal": "NO MEASURED EDGE · retain prior side · 7 exact pairs: 50.00% de-vig LAR."
   },
   {
     "away": "CIN",
@@ -82,11 +83,11 @@ export const week16PoolGames = [
     "poolSpread": 7.5,
     "day": "Sat Dec 26",
     "kickoff": "4:30 PM",
-    "rationale": "Colts can cover down seven, including on a late score. The high total also leaves room for Cincinnati to pull away.",
+    "rationale": "Dec 23 · Indy can run at a defense allowing 126 rushing yards a game and a late touchdown can rescue a two-score deficit. Burrow throwing Wednesday is not full clearance; if unrestricted, Cincinnati’s 47% third-down conversion rate can bury an Indy passing offense averaging 166 yards. https://www.cbssports.com/fantasy/football/news/bengals-joe-burrow-throws-during-wednesdays-practice/",
     "watch": "Confirm Colts QB and whether -7 or -7.5 holds.",
-    "marketLabel": "Dec 22: The Odds Gap slate CIN -7, FanDuel Research -7. Individual book page differs at -7.5; timestamps not comparable.",
+    "marketLabel": "SharpFish Wed, Dec 23, 2:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/bengals-at-colts · away spread (away/home): DraftKings -7 (-106/-113); FanDuel -7.5 (+100/-120); BetMGM -7 (-110/-108); Caesars Sportsbook -7 (-112/-107); Fanatics Sportsbook -7 (-105/-115); theScore Bet -7 (-110/-110); Hard Rock Bet -7 (-110/-110); BetRivers -7 (-118/-112).",
     "marketTotal": 53.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · 1 exact pair: 52.17% de-vig IND (single book, not consensus)."
   },
   {
     "away": "WAS",
@@ -97,11 +98,11 @@ export const week16PoolGames = [
     "poolSpread": 7.5,
     "day": "Sat Dec 26",
     "kickoff": "8:00 PM",
-    "rationale": "A Minnesota touchdown win is enough for Washington. Repeated stalled drives against pressure would threaten that case.",
+    "rationale": "Dec 23 · Washington’s run defense and Minnesota’s sub-20 scoring average make seven valuable. But Minnesota has 48 sacks and allows just 171 passing yards per game indoors. If Washington falls behind, its +11 turnover margin is poor insurance against that rush. Daniels practiced fully Tuesday. https://www.commanders.com/news/commanders-vs-vikings-week-16-injury-report-2026",
     "watch": "Washington QB and offensive line.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:42 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/commanders-at-vikings · away spread (away/home odds): DraftKings +7 (-112/-107); FanDuel +6.5 (+100/-120); BetMGM +7 (-110/-108); Caesars Sportsbook +7 (-114/-106); Fanatics Sportsbook +7 (-110/-110); theScore Bet +7 (-110/-110); Hard Rock Bet +7 (-110/-110); BetRivers +7 (-109/-114).",
-    "marketTotal": 41.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "marketLabel": "SharpFish Wed, Dec 23, 3:30 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/commanders-at-vikings · away spread (away/home): DraftKings +7 (-110/-109); FanDuel +6.5 (+100/-120); BetMGM +7 (-110/-108); Caesars Sportsbook +7 (-114/-106); Fanatics Sportsbook +7 (-110/-110); theScore Bet +7 (-110/-110); Hard Rock Bet +7 (-110/-110); BetRivers +7 (-120/-110).",
+    "marketTotal": 42.5,
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "TB",
@@ -112,11 +113,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Sun Dec 27",
     "kickoff": "1:00 PM",
-    "rationale": "Atlanta covers a field-goal loss at home. Tampa scoring touchdowns instead of settling for kicks breaks that script.",
+    "rationale": "Dec 23 · Atlanta has allowed 20 fewer sacks than Tampa and can attack through the air if the Bucs stuff the run. Tampa’s 148 rushing yards per game and Atlanta’s 33% third-down rate could keep the Falcons off the field. Don’t bank on Atlanta repeating a −12 turnover margin.",
     "watch": "Atlanta red-zone defense and Tampa backfield.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:39 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/buccaneers-at-falcons · away spread (away/home odds): DraftKings -3 (-105/-114); FanDuel -3 (-110/-110); BetMGM -3 (-108/-110); Caesars Sportsbook -3 (-109/-110); Fanatics Sportsbook -3 (-110/-110); theScore Bet -3 (-115/-105); Hard Rock Bet -3 (-110/-110); BetRivers -2.5 (-120/-104).",
+    "marketLabel": "SharpFish Wed, Dec 23, 2:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/buccaneers-at-falcons · away spread (away/home): DraftKings -3 (-102/-118); FanDuel -3 (-105/-115); BetMGM -3 (-105/-115); Caesars Sportsbook -3 (-104/-115); Fanatics Sportsbook -2.5 (-120/+100); theScore Bet -3 (-105/-115); Hard Rock Bet -3 (-105/-115); BetRivers -3 (-105/-118).",
     "marketTotal": 42.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "LAC",
@@ -127,11 +128,11 @@ export const week16PoolGames = [
     "poolSpread": 4.5,
     "day": "Sun Dec 27",
     "kickoff": "1:00 PM",
-    "rationale": "Miami can lose by four; the extra half point matters less than crossing three. A Chargers lead could force Miami into obvious passing downs.",
+    "rationale": "Dec 23 · The Chargers travel east for an early kickoff with 50 sacks allowed and 27 giveaways. That leaves room for Miami to lose by four. Miami converts just 32% on third down, so even an ordinary Chargers rushing day can leave the Dolphins too few possessions.",
     "watch": "Verify both QBs and whether the market settles above four.",
-    "marketLabel": "Dec 22: The Odds Gap slate LAC -4; FanDuel Research -4.5. No synchronized pair.",
+    "marketLabel": "SharpFish Wed, Dec 23, 2:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/chargers-at-dolphins · away spread (away/home): DraftKings -4.5 (-105/-114); FanDuel -3.5 (-120/+100); BetMGM -4.5 (-105/-112); Caesars Sportsbook -4 (-113/-107); Fanatics Sportsbook -4.5 (-105/-115); theScore Bet -4 (-115/-105); Hard Rock Bet -4.5 (-110/-110); BetRivers -4.5 (-110/-113).",
     "marketTotal": 41.5,
-    "signal": "NO MEASURED EDGE · No matched pool-line sample used."
+    "signal": "SMALL EXACT-LINE PRICE LEAN · 5 exact pairs: 50.77% de-vig MIA."
   },
   {
     "away": "ARI",
@@ -142,11 +143,11 @@ export const week16PoolGames = [
     "poolSpread": 6.5,
     "day": "Sun Dec 27",
     "kickoff": "1:00 PM",
-    "rationale": "Arizona gets more than most quotes but still loses on a seven-point margin. A Saints touchdown instead of two field goals is decisive.",
+    "rationale": "Dec 23 · New Orleans allows 134 rushing yards a game and has 26 giveaways, offering Arizona a path to shorten drives or score late. Thin cushion: a full TD loses, and the Saints convert 44% on third down against a defense allowing 30 points a game. Beck starts in place of Slovis; prior passing numbers are a weak guide. https://www.azcardinals.com/news/carson-beck-s-turn-again-cardinals-to-start-rookie-qb-against-saints-kedon-slovis",
     "watch": "Arizona pass protection and Saints goal-line personnel.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:36 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/cardinals-at-saints · away spread (away/home odds): DraftKings +6.5 (-112/-107); FanDuel +5.5 (-105/-115); BetMGM +6 (-108/-110); Caesars Sportsbook +6 (-113/-107); Fanatics Sportsbook +6 (-110/-110); theScore Bet +6.5 (-110/-110); Hard Rock Bet +6 (-110/-110); BetRivers +6 (-118/-112).",
+    "marketLabel": "SharpFish Wed, Dec 23, 5:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/cardinals-at-saints · away spread (away/home): DraftKings +6 (-107/-112); FanDuel +6.5 (-115/-105); BetMGM +6.5 (-112/-105); Caesars Sportsbook +6.5 (-114/-107); Fanatics Sportsbook +6.5 (-115/-105); theScore Bet +6.5 (-105/-115); Hard Rock Bet +6 (-105/-115); BetRivers +6.5 (-113/-109).",
     "marketTotal": 44.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · 2 exact pairs, ARI median no-vig 50.27%."
+    "signal": "SMALL EXACT-LINE PRICE LEAN · 6 exact pairs: 50.76% de-vig ARI."
   },
   {
     "away": "NE",
@@ -157,11 +158,11 @@ export const week16PoolGames = [
     "poolSpread": 1.5,
     "day": "Sun Dec 27",
     "kickoff": "1:00 PM",
-    "rationale": "A Jets field-goal win clears this price. A low-possession game increases exposure to a missed kick or one-point finish.",
+    "rationale": "Dec 23 · The Jets’ 39 sacks against a line that has yielded 40 could create the short field needed to win by two. New England converts third downs more often and can run at a defense allowing 123 yards per game. A one-point win still loses; no extrapolation from turnover margins.",
     "watch": "New England QB and kicking conditions.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:42 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/patriots-at-jets · away spread (away/home odds): DraftKings +1.5 (-112/-107); FanDuel +2.5 (-114/-106); BetMGM +1.5 (-108/-110); Caesars Sportsbook +1.5 (-105/-115); Fanatics Sportsbook +2 (-110/-110); theScore Bet +1.5 (+100/-120); Hard Rock Bet +2.5 (-110/-110); BetRivers +2.5 (-115/-107).",
+    "marketLabel": "SharpFish Wed, Dec 23, 4:30 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/patriots-at-jets · away spread (away/home): DraftKings +2.5 (-108/-111); FanDuel +2.5 (-112/-108); BetMGM +2.5 (-108/-110); Caesars Sportsbook +2.5 (-109/-110); Fanatics Sportsbook +2.5 (-105/-115); theScore Bet +2.5 (-110/-110); Hard Rock Bet +2.5 (-110/-110); BetRivers +2.5 (-113/-110).",
     "marketTotal": 40.5,
-    "signal": "SMALL EXACT-LINE · 4 exact pairs, NYJ median no-vig 50.65%."
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "CAR",
@@ -172,11 +173,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Sun Dec 27",
     "kickoff": "1:00 PM",
-    "rationale": "Pittsburgh covers a three-point loss and several books charge extra even at +3. A Carolina lead forcing predictable passes is the risk.",
+    "rationale": "Dec 23 · Pittsburgh allows 84 rushing yards per game and can force long passing downs against a line that’s given up 40 sacks. Getting past three matters at home. Carolina’s 29 points per game and explosive passing potential could overwhelm a Steelers offense averaging under 20. Will Howard makes his NFL debut. https://www.steelers.com/news/steelers-to-start-will-howard-at-qb-vs-carolina",
     "watch": "Pittsburgh quarterback and pass protection.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:36 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/panthers-at-steelers · away spread (away/home odds): DraftKings -3 (-108/-111); FanDuel -3 (-110/-110); BetMGM -3 (-108/-110); Caesars Sportsbook -3 (-105/-115); Fanatics Sportsbook -3 (-105/-115); theScore Bet -3 (-105/-115); Hard Rock Bet -3 (-105/-115); BetRivers -3 (-120/-104).",
+    "marketLabel": "The Odds Gap Dec 23 afternoon (retrieval, not quote time): CAR −3 −101 ProphetX / PIT +3 −110 BetMGM. Cross-book screen only.",
     "marketTotal": 42.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "CLE",
@@ -187,11 +188,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Sun Dec 27",
     "kickoff": "1:00 PM",
-    "rationale": "A Baltimore field goal changes a loss at +2.5 to a win here. Baltimore is heavily priced at -2.5, so do not count the entire point as free value.",
+    "rationale": "Dec 23 · Cleveland’s defense allows 20 points per game and Baltimore converts only 34% on third down. Getting above three helps even if the offense stalls. The risk is Cleveland’s 50 sacks allowed: repeated short fields can turn a close game into a clear Ravens win.",
     "watch": "Cleveland offensive line and Baltimore QB mobility.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:39 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/browns-at-ravens · away spread (away/home odds): DraftKings +3 (-116/-103); FanDuel +2.5 (-106/-114); BetMGM +2.5 (-102/-118); Caesars Sportsbook +2.5 (-103/-117); Fanatics Sportsbook +2.5 (+100/-120); theScore Bet +3 (-120/+100); Hard Rock Bet +2.5 (-105/-115); BetRivers +2.5 (-105/-118).",
-    "marketTotal": 40.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "marketLabel": "SharpFish Wed, Dec 23, 4:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/browns-at-ravens · away spread (away/home): DraftKings +3 (-108/-111); FanDuel +3 (-110/-110); BetMGM +3 (-110/-108); Caesars Sportsbook +3 (-108/-112); Fanatics Sportsbook +3 (-110/-110); theScore Bet +3 (-105/-115); Hard Rock Bet +3 (-110/-110); BetRivers +2.5 (-104/-120).",
+    "marketTotal": 41,
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "TEN",
@@ -202,11 +203,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Sun Dec 27",
     "kickoff": "4:05 PM",
-    "rationale": "The pool crosses three. Raiders prices at -2.5 lean strongly their way, but Tennessee attracts support at +3. A high-scoring runaway defeats the hook.",
+    "rationale": "Dec 23 · Vegas allows 136 rushing yards a game and has conceded 40 sacks. Tennessee can keep this close without winning a shootout, and three is covered. The Titans concede 259 passing yards per game; a fast Raiders start could force Tennessee away from the run indoors.",
     "watch": "Raiders pass protection and Tennessee secondary.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:42 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/titans-at-raiders · away spread (away/home odds): DraftKings +2.5 (+101/-121); FanDuel +2.5 (+100/-120); BetMGM +3 (-118/-102); Caesars Sportsbook +2.5 (+100/-120); Fanatics Sportsbook +2.5 (+100/-120); theScore Bet +3 (-120/+100); Hard Rock Bet +2.5 (+100/-120); BetRivers +3 (-125/-106).",
+    "marketLabel": "SharpFish Wed, Dec 23, 4:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/titans-at-raiders · away spread (away/home): DraftKings +3 (-116/-103); FanDuel +2.5 (+100/-120); BetMGM +2.5 (+100/-118); Caesars Sportsbook +3 (-118/-102); Fanatics Sportsbook +2.5 (+100/-120); theScore Bet +3 (-115/-105); Hard Rock Bet +2.5 (+100/-120); BetRivers +2.5 (-103/-122).",
     "marketTotal": 51.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "SF",
@@ -217,11 +218,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Sun Dec 27",
     "kickoff": "4:25 PM",
-    "rationale": "Kansas City covers a field-goal loss at home. San Francisco has more rest after Thursday versus Monday, which could matter late.",
+    "rationale": "Dec 23 · Kansas City has allowed just 18 sacks and 17 points per game on defense. Keeping the offense on schedule gives the home team a field-goal path. San Francisco converts 51% of third downs and can sustain long drives if the Chiefs can’t stop the run.",
     "watch": "Chiefs recovery and defensive front.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:42 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/49ers-at-chiefs · away spread (away/home odds): DraftKings -3 (-114/-105); FanDuel -3 (-115/-105); BetMGM -3 (-110/-108); Caesars Sportsbook -3 (-108/-112); Fanatics Sportsbook -3 (-110/-110); theScore Bet -3 (-110/-110); Hard Rock Bet -3 (-110/-110); BetRivers -3 (-108/-113).",
-    "marketTotal": 47.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "marketLabel": "The Odds Gap Dec 23 afternoon (retrieval, not quote time): SF −3 −110 Hard Rock Bet / KC +3 +100 BetMGM. Cross-book screen only.",
+    "marketTotal": 47,
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   },
   {
     "away": "JAX",
@@ -232,11 +233,11 @@ export const week16PoolGames = [
     "poolSpread": 3.5,
     "day": "Sun Dec 27",
     "kickoff": "8:20 PM",
-    "rationale": "Most exact quotes lean Jacksonville, with some -4 support. A Dallas late touchdown can still turn a ten-point lead into a non-cover.",
+    "rationale": "Dec 23 · Dallas allows 152 rushing yards per game, so Jacksonville can protect a lead without relying entirely on Lawrence. Practice plans aren’t clearance. Dallas scores 29 a game and can erase a four-point margin late against a depleted Jacksonville line if drives stall. https://www.cbssports.com/fantasy/football/news/jaguars-trevor-lawrence-slated-to-practice-wednesday/",
     "watch": "Lawrence clearance and Dallas secondary.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:36 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/jaguars-at-cowboys · away spread (away/home odds): DraftKings -3.5 (-114/-105); FanDuel -3.5 (-110/-110); BetMGM -3.5 (-110/-108); Caesars Sportsbook -3.5 (-113/-106); Fanatics Sportsbook -3.5 (-115/-105); theScore Bet -4 (-105/-115); Hard Rock Bet -3.5 (-115/-105); BetRivers -4 (-109/-112).",
-    "marketTotal": 54,
-    "signal": "SMALL EXACT-LINE · 6 exact pairs, JAX median no-vig 50.87%."
+    "marketLabel": "SharpFish Wed, Dec 23, 2:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/jaguars-at-cowboys · away spread (away/home): DraftKings -3.5 (-114/-105); FanDuel -3.5 (-115/-105); BetMGM -4 (-105/-112); Caesars Sportsbook -3.5 (-113/-106); Fanatics Sportsbook -3.5 (-110/-110); theScore Bet -4 (-110/-110); Hard Rock Bet -3.5 (-115/-105); BetRivers -4 (-110/-110).",
+    "marketTotal": 55,
+    "signal": "SMALL EXACT-LINE PRICE LEAN · 5 exact pairs: 50.98% de-vig JAX."
   },
   {
     "away": "NYG",
@@ -247,10 +248,10 @@ export const week16PoolGames = [
     "poolSpread": 6.5,
     "day": "Mon Dec 28",
     "kickoff": "8:15 PM",
-    "rationale": "The Giants beat the market by half a point or more but a touchdown still beats them. A healthy Detroit receiving group weakens the case.",
+    "rationale": "Dec 23 · Detroit allows 238 passing yards per game, leaving a late scoring route indoors, especially if St. Brown’s ribs limit Detroit’s ability to extend drives. A seven-point loss fails: Detroit’s 52 sacks against 41 allowed by New York are the strongest countercase. https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-182757044.html",
     "watch": "St. Brown ribs and Detroit backfield before the pool deadline.",
-    "marketLabel": "SharpFish Tue, Dec 22, 6:39 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/giants-at-lions · away spread (away/home odds): DraftKings +6 (-110/-109); FanDuel +5.5 (-105/-115); BetMGM +6 (-110/-108); Caesars Sportsbook +6 (-109/-110); Fanatics Sportsbook +5.5 (-105/-115); theScore Bet +5.5 (-105/-115); Hard Rock Bet +6 (-110/-110); BetRivers +6 (-109/-112).",
-    "marketTotal": 49,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No matched pool-line sample used."
+    "marketLabel": "SharpFish Wed, Dec 23, 5:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/giants-at-lions · away spread (away/home): DraftKings +5.5 (-106/-113); FanDuel +5.5 (-105/-115); BetMGM +6 (-112/-105); Caesars Sportsbook +5.5 (-109/-110); Fanatics Sportsbook +5.5 (-105/-115); theScore Bet +5.5 (-110/-110); Hard Rock Bet +5.5 (-110/-110); BetRivers +6 (-109/-112).",
+    "marketTotal": 50,
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · No exact-line pair."
   }
 ];
