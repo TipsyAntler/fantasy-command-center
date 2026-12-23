@@ -31,17 +31,17 @@ export const week16PoolGames = [
   {
     "away": "GB",
     "home": "CHI",
-    "poolPick": "CHI",
-    "poolLine": -3.5,
+    "poolPick": "GB",
+    "poolLine": 3.5,
     "poolFavorite": "CHI",
     "poolSpread": 3.5,
     "day": "Fri Dec 25",
     "kickoff": "1:00 PM",
-    "rationale": "A narrow price tiebreak for Chicago. A late Green Bay field goal can turn a six-point deficit into a cover.",
-    "watch": "Wind and the availability of both passing attacks.",
-    "marketLabel": "SharpFish Tue, Dec 22, 9:03 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/packers-at-bears · away spread (away/home odds): DraftKings +3.5 (-112/-107); FanDuel +3.5 (-108/-112); BetMGM +3.5 (-108/-110); Caesars Sportsbook +3.5 (-109/-110); Fanatics Sportsbook +3.5 (-110/-110); theScore Bet +3.5 (-110/-110); Hard Rock Bet +3.5 (-105/-115); BetRivers +4 (-114/-107).",
-    "marketTotal": 49.5,
-    "signal": "SMALL EXACT-LINE · 7 exact pairs, CHI median no-vig 50.11%."
+    "rationale": "Dec 23: CHI -3.5 → GB +3.5. All eight prices now favor Green Bay, including a three-point loss. GB allows 5.0 yards/play vs Chicago’s 5.9; four Bears DBs estimated out of Tuesday practice vs two Packers CBs. These are cross-checks, not extra points added to the market. Chicago’s 4.3 vs GB’s 3.4 yards/rush matters if gusts limit downfield throws.",
+    "watch": "Recheck Wednesday DB participation and wind (20 mph, gusts 28 forecast). https://www.packers.com/news/packers-bears-injury-report-dec-22-2026 · https://www.teamrankings.com/nfl/matchup/packers-bears-week-16-2026/efficiency · https://ffbeacon.com/season/weather",
+    "marketLabel": "SharpFish Wed, Dec 23, 9:03 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/packers-at-bears · GB +3.5 / CHI -3.5: DraftKings -119/-101; FanDuel -115/-105; BetMGM -112/-105; Caesars -114/-105; Fanatics -115/-105; theScore -120/+100; Hard Rock -115/-105; BetRivers -114/-107. Total: The Odds Gap Dec 23. Prior CHI 50.11%: SharpFish Tue, Dec 22, 9:03 AM ET · https://sharpfishanalytics.com/nfl/2026/week-16/packers-at-bears · away spread (away/home odds): DraftKings +3.5 (-112/-107); FanDuel +3.5 (-108/-112); BetMGM +3.5 (-108/-110); Caesars Sportsbook +3.5 (-109/-110); Fanatics Sportsbook +3.5 (-110/-110); theScore Bet +3.5 (-110/-110); Hard Rock Bet +3.5 (-105/-115); BetRivers +4 (-114/-107).",
+    "marketTotal": 48.5,
+    "signal": "SMALL EXACT-LINE · 8 exact pairs, GB median no-vig 51.08%. Independent feeds not guaranteed."
   },
   {
     "away": "BUF",
