@@ -4,7 +4,7 @@ export const week16CapturedLabel = "Dec 22 · 9:23 AM ET · SZN screenshots";
 export const week16ReviewedAt: string = "2026-12-23T17:20:00-05:00";
 export const week16ReviewedLabel: string = "Dec 23 · 5:20 PM ET";
 export const week16PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week16PoolStatus = "First kickoff Thu Dec 24 at 8:15 PM ET. Six games before Sunday. Aim to enter all picks before Thursday kickoff; respect earlier pool deadlines";
+export const week16PoolStatus = "Respect individual kickoffs and any earlier pool lock. Dec 25 targeted updates: LAR–SEA and CIN–IND only; full audit timestamp unchanged.";
 export const week16MarketAsOf = "Dec 23 · Dated SharpFish snapshots, median proportional de-vig at matching spreads only, one BetRivers feed; independence unverified. Totals and line cross-check https://theoddsgap.com/weeklyslate/nfl. NFL Week 16 raw stats https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2016%20Capsules.pdf · weather https://ffbeacon.com/season/weather. Matchup scenarios test the market, not additional model points. No complete opponent-adjusted model, final weekend statuses or confirmed pool-wide cutoff.";
 export const week16Standing = {correct:106,rank:69,leaderCorrect:133,weeklyRank:57,weeklyCorrect:7};
 export const week15VisibleResultsPicks = ["LAC +11.5","PHI +11.5","BUF -2.5","MIA +13.5","IND +1.5","NYG -2.5","PIT -2.5","TB -6.5","WAS -5.5","CAR +3.5"] as const; // Remaining six and tiebreaker not shown.
@@ -62,17 +62,17 @@ export const week16PoolGames = [
   {
     "away": "LAR",
     "home": "SEA",
-    "poolPick": "LAR",
-    "poolLine": 3.5,
+    "poolPick": "SEA",
+    "poolLine": -3.5,
     "poolFavorite": "SEA",
     "poolSpread": 3.5,
     "day": "Fri Dec 25",
     "kickoff": "8:15 PM",
-    "rationale": "Dec 23 · Both defenses allow under 20 points and the Rams protect well (23 sacks allowed). A field goal loss works. Seattle allows just 91 rushing yards a game and has 40 sacks; forcing obvious passing downs at home could turn this into a two-score game. No weather boost assumed.",
-    "watch": "Rams tackle availability and Seattle wind.",
-    "marketLabel": "SharpFish Wed, Dec 23, 4:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/rams-at-seahawks · away spread (away/home): DraftKings +3.5 (-113/-106); FanDuel +3.5 (-110/-110); BetMGM +3.5 (-112/-105); Caesars Sportsbook +3.5 (-109/-110); Fanatics Sportsbook +3.5 (-115/-105); theScore Bet +3 (+100/-120); Hard Rock Bet +3.5 (-110/-110); BetRivers +3.5 (-109/-112).",
-    "marketTotal": 40.5,
-    "signal": "NO MEASURED EDGE · retain prior side · 7 exact pairs: 50.00% de-vig LAR."
+    "rationale": "Dec 25 · LAR +3.5 → SEA -3.5. Five of eight quotes moved beyond the frozen number; two of three matching pairs favor Seattle. Seattle’s returning edge and safety depth can force long third downs without Adams as a finishing target. The strongest counter: Jobe and Charbonnet are out, and a low total leaves a field-goal win very live. Treat absences as priced, not a second edge. https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks · https://amp.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "watch": "Garrett questionable at review. Friday 8:15 PM ET or earlier pool lock.",
+    "marketLabel": "SharpFish Fri Dec 25 6:06 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/rams-at-seahawks · LAR/SEA: DK +3.5 (-102/-117); FanDuel +3.5 (-108/-112); BetRivers +3.5 (-112/-109), excluding matching Bally and PARX. BetMGM +4 (-105/-105); Caesars +4 (-109/-110); Fanatics and Hard Rock +4 (-110/-110); theScore +4 (-115/-105). https://theoddsgap.com/odds/nfl/los-angeles-rams-vs-seattle-seahawks 5 PM ET Pinnacle +4 (-103/-107), ProphetX +4 (-109/-105). Dec 23 prior: LAR 50.00% median, 7 pairs.",
+    "marketTotal": 38.5,
+    "signal": "SMALL EXACT-LINE PRICE LEAN · 3 exact pairs: 50.43% median de-vig SEA. Half-point advantage vs -4 uncalibrated."
   },
   {
     "away": "CIN",
@@ -83,11 +83,11 @@ export const week16PoolGames = [
     "poolSpread": 7.5,
     "day": "Sat Dec 26",
     "kickoff": "4:30 PM",
-    "rationale": "Dec 23 · Indy can run at a defense allowing 126 rushing yards a game and a late touchdown can rescue a two-score deficit. Burrow throwing Wednesday is not full clearance; if unrestricted, Cincinnati’s 47% third-down conversion rate can bury an Indy passing offense averaging 166 yards. https://www.cbssports.com/fantasy/football/news/bengals-joe-burrow-throws-during-wednesdays-practice/",
-    "watch": "Confirm Colts QB and whether -7 or -7.5 holds.",
-    "marketLabel": "SharpFish Wed, Dec 23, 2:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/bengals-at-colts · away spread (away/home): DraftKings -7 (-106/-113); FanDuel -7.5 (+100/-120); BetMGM -7 (-110/-108); Caesars Sportsbook -7 (-112/-107); Fanatics Sportsbook -7 (-105/-115); theScore Bet -7 (-110/-110); Hard Rock Bet -7 (-110/-110); BetRivers -7 (-118/-112).",
+    "rationale": "Dec 25 · Burrow off the status list against a secondary missing Gardner and Walley. Richardson tops the Colts depth chart; Taylor can shorten the game against a defense allowing 126 rushing yards per game. A late touchdown can still cover a 14-point deficit. The former Indy number advantage is gone, but matching books remain split across sources. https://www.colts.com/news/colts-release-unofficial-depth-chart-for-week-16-v-bengals · https://amp.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "watch": "Recheck Chase Brown and exact prices before Saturday kickoff.",
+    "marketLabel": "SharpFish Fri Dec 25 6 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/bengals-at-colts · CIN/IND: FanDuel -7.5 (-110/-110), BetRivers -7.5 (-110/-112); DK -8.5 (-109/-110), Caesars -8.5 (-104/-117), Fanatics -8.5 (-105/-115), BetMGM -8 (-110/-108), Hard Rock and theScore -8 (-110/-110). https://theoddsgap.com/odds/nfl/cincinnati-bengals-vs-indianapolis-colts 5 PM ET ProphetX -7.5 (-115/+105), Novig (-117/+105) favor CIN; not pooled across times.",
     "marketTotal": 53.5,
-    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · 1 exact pair: 52.17% de-vig IND (single book, not consensus)."
+    "signal": "NO MEASURED EDGE · retain IND pending recheck · 2 exact book pairs 50.11% median IND, wider lines favor CIN."
   },
   {
     "away": "WAS",
