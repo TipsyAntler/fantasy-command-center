@@ -77,17 +77,17 @@ export const week16PoolGames = [
   {
     "away": "CIN",
     "home": "IND",
-    "poolPick": "IND",
-    "poolLine": 7.5,
+    "poolPick": "CIN",
+    "poolLine": -7.5,
     "poolFavorite": "CIN",
     "poolSpread": 7.5,
     "day": "Sat Dec 26",
     "kickoff": "4:30 PM",
-    "rationale": "Dec 25 · Burrow off the status list against a secondary missing Gardner and Walley. Richardson tops the Colts depth chart; Taylor can shorten the game against a defense allowing 126 rushing yards per game. A late touchdown can still cover a 14-point deficit. The former Indy number advantage is gone, but matching books remain split across sources. https://www.colts.com/news/colts-release-unofficial-depth-chart-for-week-16-v-bengals · https://amp.nfl.com/news/nfl-week-16-injury-report-2026-season",
-    "watch": "Recheck Chase Brown and exact prices before Saturday kickoff.",
-    "marketLabel": "SharpFish Fri Dec 25 6 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/bengals-at-colts · CIN/IND: FanDuel -7.5 (-110/-110), BetRivers -7.5 (-110/-112); DK -8.5 (-109/-110), Caesars -8.5 (-104/-117), Fanatics -8.5 (-105/-115), BetMGM -8 (-110/-108), Hard Rock and theScore -8 (-110/-110). https://theoddsgap.com/odds/nfl/cincinnati-bengals-vs-indianapolis-colts 5 PM ET ProphetX -7.5 (-115/+105), Novig (-117/+105) favor CIN; not pooled across times.",
-    "marketTotal": 53.5,
-    "signal": "NO MEASURED EDGE · retain IND pending recheck · 2 exact book pairs 50.11% median IND, wider lines favor CIN."
+    "rationale": "Dec 25, 8 PM ET · IND +7.5 → CIN -7.5. BetRivers moved off the pool number to -8 and the wider market now clears -7.5 almost everywhere. Burrow has no injury designation despite limited work; Gardner and Walley are missing, and losing Stewart and Allen makes it harder to protect replacement corners with a light box. Those absences are priced, not extra points. Taylor can still shorten this indoors against a defense allowing 126 rushing yards per game; a late Colts TD down 14 beats this pick. The line still loses on seven. https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals · https://www.colts.com/news/colts-release-unofficial-depth-chart-for-week-16-v-bengals · https://amp.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "watch": "Reassess if Burrow has a setback, Brown is limited or the market returns to seven before lock.",
+    "marketLabel": "Dec 25 8 PM ET https://www.oddslive.bet/nfl/indianapolis-colts-vs-cincinnati-bengals-2026-12-26 · CIN/IND: FanDuel -7.5 (-110/-110); BetRivers -8 (-114/-108), BetMGM -8 (-112/-105); DK -8.5 (-109/-110), Caesars -8.5 (-104/-117), Fanatics -8.5 (-110/-110), Bovada -8.5 (-108/-112); BetUS, BetOnline and MyBookie -9 (-110/-110), LowVig -9 (-103/-107), Circa -9.5 (-110/-110). Same time https://theoddsgap.com/odds/nfl/cincinnati-bengals-vs-indianapolis-colts · Novig -8.5 (-108/-104), ProphetX -8.5 (-105/-107). Overlap not recounted. SharpFish Fri Dec 25 6 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/bengals-at-colts · CIN/IND: FanDuel -7.5 (-110/-110), BetRivers -7.5 (-110/-112); DK -8.5 (-109/-110), Caesars -8.5 (-104/-117), Fanatics -8.5 (-105/-115), BetMGM -8 (-110/-108), Hard Rock and theScore -8 (-110/-110). https://theoddsgap.com/odds/nfl/cincinnati-bengals-vs-indianapolis-colts 5 PM ET ProphetX -7.5 (-115/+105), Novig (-117/+105) favor CIN; not pooled across times.",
+    "marketTotal": 54,
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · 11 of 12 lines above 7.5. Only exact pair 50% de-vig; no same-line consensus."
   },
   {
     "away": "WAS",
