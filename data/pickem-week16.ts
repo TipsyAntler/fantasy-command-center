@@ -4,7 +4,7 @@ export const week16CapturedLabel = "Dec 22 · 9:23 AM ET · SZN screenshots";
 export const week16ReviewedAt: string = "2026-12-23T17:20:00-05:00";
 export const week16ReviewedLabel: string = "Dec 23 · 5:20 PM ET";
 export const week16PoolName = "The SZN · NFL Super Pick'em · NFL-575";
-export const week16PoolStatus = "Respect individual kickoffs and any earlier pool lock. Dec 25 targeted updates: LAR–SEA and CIN–IND only; full audit timestamp unchanged.";
+export const week16PoolStatus = "Respect individual kickoffs and any earlier pool lock. Dec 26 targeted updates: ARI–NO and JAX–DAL; full audit timestamp unchanged.";
 export const week16MarketAsOf = "Dec 23 · Dated SharpFish snapshots, median proportional de-vig at matching spreads only, one BetRivers feed; independence unverified. Totals and line cross-check https://theoddsgap.com/weeklyslate/nfl. NFL Week 16 raw stats https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2016%20Capsules.pdf · weather https://ffbeacon.com/season/weather. Matchup scenarios test the market, not additional model points. No complete opponent-adjusted model, final weekend statuses or confirmed pool-wide cutoff.";
 export const week16Standing = {correct:106,rank:69,leaderCorrect:133,weeklyRank:57,weeklyCorrect:7};
 export const week15VisibleResultsPicks = ["LAC +11.5","PHI +11.5","BUF -2.5","MIA +13.5","IND +1.5","NYG -2.5","PIT -2.5","TB -6.5","WAS -5.5","CAR +3.5"] as const; // Remaining six and tiebreaker not shown.
@@ -137,17 +137,17 @@ export const week16PoolGames = [
   {
     "away": "ARI",
     "home": "NO",
-    "poolPick": "ARI",
-    "poolLine": 6.5,
+    "poolPick": "NO",
+    "poolLine": -6.5,
     "poolFavorite": "NO",
     "poolSpread": 6.5,
     "day": "Sun Dec 27",
     "kickoff": "1:00 PM",
-    "rationale": "Dec 23 · New Orleans allows 134 rushing yards a game and has 26 giveaways, offering Arizona a path to shorten drives or score late. Thin cushion: a full TD loses, and the Saints convert 44% on third down against a defense allowing 30 points a game. Beck starts in place of Slovis; prior passing numbers are a weak guide. https://www.azcardinals.com/news/carson-beck-s-turn-again-cardinals-to-start-rookie-qb-against-saints-kedon-slovis",
-    "watch": "Arizona pass protection and Saints goal-line personnel.",
-    "marketLabel": "SharpFish Wed, Dec 23, 5:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/cardinals-at-saints · away spread (away/home): DraftKings +6 (-107/-112); FanDuel +6.5 (-115/-105); BetMGM +6.5 (-112/-105); Caesars Sportsbook +6.5 (-114/-107); Fanatics Sportsbook +6.5 (-115/-105); theScore Bet +6.5 (-105/-115); Hard Rock Bet +6 (-105/-115); BetRivers +6.5 (-113/-109).",
+    "rationale": "Dec 26 · ARI +6.5 → NO -6.5. A seven-point win now covers at the frozen number. Rattler has accounted for seven TDs in three starts; sustaining drives against a defense allowing 30 per game matters more than extrapolating that short scoring streak. Arizona can still shorten the game against a front allowing 134 rushing yards per game and exploit Saints giveaways. Beck chasing a deficit is the downside. Shough’s absence is known, not an extra adjustment. https://www.neworleanssaints.com/news/saints-vs-cardinals-2026-nfl-week-16-key-ingredients-to-victory https://amp.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "watch": "Revisit if the market falls below seven and exact prices favor Arizona.",
+    "marketLabel": "Dec 26 · https://theoddsgap.com/odds/nfl/arizona-cardinals-vs-new-orleans-saints 10:01 PM ET: all 12 at ARI +7/NO -7 including DraftKings -109/-110, Caesars -112/-107, FanDuel -110/-110, ProphetX -107/-107. No inference of cover probability from seven. https://sharpfishanalytics.com/nfl/2026/week-16/cardinals-at-saints 9:57 PM ET exact ARI/NO FanDuel -105/-115 and BetRivers -112/-112 (shared feeds excluded); six others at seven. Earlier: SharpFish Wed, Dec 23, 5:00 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/cardinals-at-saints · away spread (away/home): DraftKings +6 (-107/-112); FanDuel +6.5 (-115/-105); BetMGM +6.5 (-112/-105); Caesars Sportsbook +6.5 (-114/-107); Fanatics Sportsbook +6.5 (-115/-105); theScore Bet +6.5 (-105/-115); Hard Rock Bet +6 (-105/-115); BetRivers +6.5 (-113/-109).",
     "marketTotal": 44.5,
-    "signal": "SMALL EXACT-LINE PRICE LEAN · 6 exact pairs: 50.76% de-vig ARI."
+    "signal": "FROZEN-NUMBER ADVANTAGE · size uncalibrated · Market seven; two earlier exact pairs lean NO 50.54% de-vig."
   },
   {
     "away": "NE",
@@ -227,17 +227,17 @@ export const week16PoolGames = [
   {
     "away": "JAX",
     "home": "DAL",
-    "poolPick": "JAX",
-    "poolLine": -3.5,
+    "poolPick": "DAL",
+    "poolLine": 3.5,
     "poolFavorite": "JAX",
     "poolSpread": 3.5,
     "day": "Sun Dec 27",
     "kickoff": "8:20 PM",
-    "rationale": "Dec 23 · Dallas allows 152 rushing yards per game, so Jacksonville can protect a lead without relying entirely on Lawrence. Practice plans aren’t clearance. Dallas scores 29 a game and can erase a four-point margin late against a depleted Jacksonville line if drives stall. https://www.cbssports.com/fantasy/football/news/jaguars-trevor-lawrence-slated-to-practice-wednesday/",
-    "watch": "Lawrence clearance and Dallas secondary.",
-    "marketLabel": "SharpFish Wed, Dec 23, 2:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/jaguars-at-cowboys · away spread (away/home): DraftKings -3.5 (-114/-105); FanDuel -3.5 (-115/-105); BetMGM -4 (-105/-112); Caesars Sportsbook -3.5 (-113/-106); Fanatics Sportsbook -3.5 (-110/-110); theScore Bet -4 (-110/-110); Hard Rock Bet -3.5 (-115/-105); BetRivers -4 (-110/-110).",
-    "marketTotal": 55,
-    "signal": "SMALL EXACT-LINE PRICE LEAN · 5 exact pairs: 50.98% de-vig JAX."
+    "rationale": "Dec 26 · JAX -3.5 → DAL +3.5. Dallas can lose by a field goal. Jacksonville’s tackle depth and Faalele’s ankle leave protection vulnerable on passing downs; a productive Dallas offense gives the home side a late scoring path. Lawrence cleared protocol and Jacksonville can attack a Dallas run defense allowing 152 yards per game to protect a lead. Both are known; the price reversal drives this narrow change. https://www.jaguars.com/news/lawrence-clears-protocol-doing-great https://www.dallascowboys.com/news/big-picture-10-cowboys-jaguars-storylines https://amp.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "watch": "Revisit on a broad return to JAX -4 or an exact-price reversal before pool lock.",
+    "marketLabel": "Dec 26 · https://theoddsgap.com/odds/nfl/jacksonville-jaguars-vs-dallas-cowboys 11 PM ET JAX -3.5/DAL +3.5: DraftKings -101/-118, FanDuel -112/-108, BetMGM, Fanatics, theScore and Hard Rock each -105/-115, Caesars -104/-117. Pinnacle reference +102/-115 separately. https://sharpfishanalytics.com/nfl/2026/week-16/jaguars-at-cowboys 9:57 PM ET five of six exact pairs favored Dallas; not pooled. Earlier: SharpFish Wed, Dec 23, 2:57 PM ET · https://sharpfishanalytics.com/nfl/2026/week-16/jaguars-at-cowboys · away spread (away/home): DraftKings -3.5 (-114/-105); FanDuel -3.5 (-115/-105); BetMGM -4 (-105/-112); Caesars Sportsbook -3.5 (-113/-106); Fanatics Sportsbook -3.5 (-110/-110); theScore Bet -4 (-110/-110); Hard Rock Bet -3.5 (-115/-105); BetRivers -4 (-110/-110).",
+    "marketTotal": 54.5,
+    "signal": "SMALL EXACT-LINE PRICE LEAN · 6 of 7 core books favor DAL; median 51.08% de-vig."
   },
   {
     "away": "NYG",
